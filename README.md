@@ -34,4 +34,5 @@ Please be sure to read the guidelines at the beginning of the Localizable.string
 • Japanese<BR>
 • Korean<BR>
 • Portuguese (Brazilian)<BR>
+• Spanish (Spain)<BR>
 • Vietnamese<BR>
