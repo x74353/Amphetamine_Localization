@@ -1787,7 +1787,7 @@
 
 // ----- APPLESCRIPT ERROR
 "alert_applescript_fail_title" = "Ocurrió un error.";
-"alert_applescript_fail_title" = "Amphetamine no pudo entender el mensaje recibido de AppleScript";
+"alert_applescript_fail_body" = "Amphetamine no pudo entender el mensaje recibido de AppleScript";
 
 // ----- LOCK SCREEN FAILURE
 "alert_lck_scrn_fail_title" = "Amphetamine no pudo bloquear la pantalla.";
