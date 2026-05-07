@@ -230,9 +230,9 @@
 
 // DEBUG MODE
 "debug_window_title" = "Consola de depuración de Amphetamine";
-"debug_column_header_souce" = "Origen";
+"debug_column_header_source" = "Origen";
 "debug_column_header_time" = "Hora";
-"debug_colum_header_message" = "Mensaje";
+"debug_column_header_message" = "Mensaje";
 
 "statbar_mi_debugMode" = "Modo de depuración...";
 "pref_debug_bttn_enable" = "Activar modo de depuración";
