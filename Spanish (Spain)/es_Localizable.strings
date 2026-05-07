@@ -279,7 +279,7 @@
 
 // THE NAME OF THE TARGET LANGUAGE
 // EXAMPLE: PUT "SPANISH" HERE IF YOU ARE TRANSLATING INTO THE SPANISH LANGUAGE
- "gen_use_locale" = "Spanish";
+"gen_use_locale" = "Spanish";
 
 // USED IN BUTTONS, MENUS
 "gen_use_end_session_cap" = "Terminar sesión";
