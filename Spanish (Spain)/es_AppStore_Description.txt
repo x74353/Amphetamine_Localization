@@ -1,0 +1,124 @@
+---------------------------------------------------------
+SUBTITLE:
+
+** NOTE: This field has a 30 character limit **
+
+Utilidad anti-suspensión Mac
+
+
+---------------------------------------------------------
+KEYWORDS: 
+
+** NOTE: If there are other keywords that would make more sense in the target language, feel free to replace these **
+
+despertar, activo, anti, suspensión, reposo, pantalla, energía, cafeína, batería, horario, monitor, salvapantallas, encendido
+
+
+---------------------------------------------------------
+APP STORE PREVIEWS:
+
+** NOTE: The following text appears in the screen shots/previews show in Amphetamine’s Mac App Store listing. Please only translate the text below each PREVIEW section. Please keep each line of text separated. **
+
+
+PREVIEW 1:
+Mantén tu Mac activo con Amphetamine.
+Inicia una sesión con un clic o define la duración.
+
+PREVIEW 2:
+Usa Triggers para automatizar el reposo del Mac.
+Wi‑Fi, USB y Bluetooth, pantalla, unidades y más.
+
+PREVIEW 3:
+Mantén tu Mac activo mientras trabajas.
+Elige una aplicación y tu Mac no dormirá mientras esté en ejecución.
+
+PREVIEW 4:
+Mantén tu Mac activo con la tapa cerrada (modo clamshell).
+Activa una alerta opcional para no olvidar que sigue activo.
+
+PREVIEW 5:
+Usa tus propias imágenes de estado.
+Personaliza casi todo, incluidos los sonidos de notificación.
+
+PREVIEW 6:
+Mantén tus unidades activas y listas para usar.
+Drive Alive evita que los discos entren en reposo. 
+
+
+---------------------------------------------------------
+DESCRIPTION:
+
+Bienvenido a Amphetamine, la utilidad de prevención de suspensión más completa creada para macOS. Amphetamine puede evitar que tu Mac entre en reposo y, opcionalmente, impedir la suspensión de sus pantallas mediante un sencillo interruptor de encendido/apagado o de forma automática con Triggers fáciles de configurar. Amphetamine es muy potente e incluye funciones avanzadas para quienes las necesitan, y sigue siendo intuitiva y fácil de usar para quienes no requieren todas las opciones.
+
+=== Haz clic para mantener tu Mac activo ===
+
+Inicia rápidamente una sesión desde el menú de Amphetamine para mantener tu Mac activo.
+
+• Indefinidamente, durante un tiempo concreto o hasta una hora específica
+• Mientras se descarga un archivo
+• Mientras se ejecuta una aplicación específica
+
+Durante una sesión, elige permitir o impedir:
+
+• El reposo (sleep) de la pantalla
+• La activación del salvapantallas
+• El reposo del sistema cuando la pantalla integrada está cerrada
+• El movimiento automático del cursor
+• El bloqueo de la pantalla
+
+=== Automatización avanzada ===
+
+Crea un Trigger para mantener tu Mac activo automáticamente. 
+
+• Mientras haya un monitor externo conectado
+• Mientras la pantalla de tu Mac se esté duplicando
+• Mientras haya un dispositivo USB o Bluetooth conectado
+• Mientras se ejecute una aplicación específica
+• Mientras se ejecute una aplicación específica y esté en primer plano
+• Mientras la batería de tu Mac se esté cargando y/o cuando supere un umbral
+• Mientras el adaptador de corriente de tu Mac esté conectado o desconectado
+• Mientras tu Mac tenga una dirección IP específica
+• Mientras tu Mac esté en una red Wi‑Fi específica
+• Mientras tu Mac esté conectado al servicio VPN Cisco AnyConnect
+• Mientras tu Mac use servidores DNS específicos
+• Mientras haya auriculares u otra salida de audio en uso
+• Mientras esté montada una unidad o volumen específico
+• Mientras la CPU de tu Mac se utilice por encima de un umbral definido
+• Cuando tu Mac lleve inactivo un tiempo determinado
+
+
+=== ¿Dónde está la trampa? ===
+
+No hay trampa. Amphetamine es 100% gratis. Es un regalo de mí para ti. ¡Disfrútalo!
+
+• Sin anuncios
+• Sin compras dentro de la app
+• Nada que desbloquear; no existe una versión «pro»
+• Sin mensajes molestos pidiéndote que valores Amphetamine
+• Sin enlaces a otras apps de pago
+• Sin seguimiento
+• Sin recopilación de datos
+ 
+
+=== ¿Qué más puede hacer Amphetamine? === 
+
+Amphetamine es la utilidad más potente y personalizable creada para macOS para mantener el equipo activo. Otras funciones destacadas son:
+
+• Bloquear la pantalla de tu Mac tras un periodo de inactividad
+• Mover el cursor de forma periódica
+• Mantener tu MacBook activo con la pantalla o tapa cerrada
+• Mantener tus unidades activas con Drive Alive
+• Compatibilidad con AppleScript
+• Usar tus propios iconos en la barra de menús
+• Usar tus propios sonidos de notificación
+• Permitir que la pantalla entre en suspensión mientras mantienes el Mac activo
+• Permitir que el salvapantallas se ejecute tras un tiempo de inactividad configurable
+• Mostrar opcionalmente el tiempo restante de la sesión en el menú (formato de 12/24 horas)
+• Finalizar automáticamente la sesión si la batería de tu Mac está baja
+• Compatibilidad con atajos de teclado para iniciar/finalizar sesiones, activar o desactivar el reposo de pantalla y más
+
+
+=== Requisitos del sistema y otros detalles === 
+
+• Amphetamine requiere macOS 10.11 El Capitan o posterior; algunas funciones necesitan una versión posterior de macOS
+• Amphetamine admite pantallas Retina y el modo oscuro de macOS.
