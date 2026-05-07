@@ -21,9 +21,9 @@ These guidelines consolidate all translation rules from the repository (README a
   - "text\nnext" should remain without spaces around `\n`.
 
 ## Proper Nouns and Branded Terms
-- Do not translate: Amphetamine, Triggers, Drive Alive, Power Protect, Quick Preferences/Settings.
+- Do not translate: Amphetamine, Triggers, Drive Alive, Power Protect, and the word "Quick" in "Quick Preferences/Settings" (translate "Preferences/Settings" using macOS's standard localization).
 - Preserve capitalization for branded features.
-- Ensure technical terminology matches Amphetamine featuress
+- Ensure technical terminology matches Amphetamine features.
 
 ## Tone and Content
 - Sarcasm/cheekiness: remove if it does not fit the target language; replace with a clear, neutral message.
