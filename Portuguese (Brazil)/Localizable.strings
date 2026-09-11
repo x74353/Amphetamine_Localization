@@ -6,36 +6,270 @@
   Created by William Gustafson on 2/21/20.
   Copyright © 2023 William C. Gustafson. All rights reserved.
  
+ 
+ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️
+ 
+  ❗️❗️ GUIDELINES PART 1; PLEASE READ ❗️❗️
+ 
+ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️
+ 
+ 
+ Hi there!
+ 
+ First off, THANK YOU for helping with translating Amphetamine into another language. I have chosen to give Amphetamine away for free, and thus, do not have the resources to hire a professional company to do this work. Thousands of people around the world use Amphetamine but certainly, if one is not a native English speaker, it must be difficult to use the more advanced features.
+ 
+ Before getting started, PLEASE read through the guidelines below. If you have any questions/run into trouble, please submit a support request at iffy.freshdesk.com.
+ 
+ Lastly, the text that needs translating in this file is ONLY on the right side of the equals sign.
+ 
+ -----------------------------------------------------------------------------------------------
+ EXAMPLE: "gen_use_end_session_cap" = "End Session";
+ 
+ • "gen_use_end_session_cap" is a unique key. Please do not change any of the unique keys.
+ • "End Session" is the text that needs to be translated.
+ -----------------------------------------------------------------------------------------------
+ 
+ Make sure to never remove the quotation marks and leave each line ending with a semicolon character ';'
+ 
+ Thanks again!
+ 
+ - William Gustafson
+   Amphetamine Creator
+ 
+ 
+ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️
+ 
+  ❗️❗️ GUIDELINES PART 2; PLEASE READ ❗️❗️
+ 
+ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️ ⭐️⭐️⭐️
+ 
+ 
+ ###########################################################################
+ 1. PLACEHOLDERS
+ ###########################################################################
+ 
+ Throughout this file, you will see in many instances of what seem to be garbled text, or odd sets of characters.
+ 
+ -----------------
+ EXAMPLES:
+ 
+ • %@
+ • %li%%
+ • %.f
+ • \n\n
+ 
+ ... etc.
+ -----------------
+ 
+ If you're not a developer, these characters may seem like they don't belong and should be removed. However, these characters are __VERY__ important and should never be removed. These characters act as placeholders for other values/text.
+ 
+ -----------------------------------------------------
+ EXAMPLE: Placeholder '%@' equals "not connected"
+ • "Power adapter %@" → "Power adapter not connected"
+ -----------------------------------------------------
+ 
+ If you remove any of these placeholders, it will likely cause great confusion to Amphetamine's users. Please take extra special care to not accidentally remove any placeholders.
+ 
+ In some cases, you may need to move the location of the placeholder if its position in the target language is not grammatically correct.
+ 
+ -------------------------------------------------------
+ EXAMPLE: Placeholder '%@' equals the word "low"
+ 
+ • ENGLISH → "%@ battery" → "low battery"
+ • SPANISH → "batería %@" → "batería baja"
+ -------------------------------------------------------
+ 
+ I have tried to add comments where placeholders exist to indicate the expected value of the placeholder. I may have missed a few. Let me know if you find one.
+
+ You should also take care to not remove any '\n' characters. Each '\n' represents a line break and each '\n\n' starts a new paragraph. This helps longer text be broken up and made easier to read. There should typically never be any whitespace/spaces before or after the \n character(s).
+ 
+ -------------------------------------------------------------------
+ EXAMPLE: This is some sample text\nshowing how a line break works.
+ -------------------------------------------------------------------
+ 
+ Notice how the '\n' placeholder in "text\nshowing" does not have any spaces around it? This is the correct format.
+ 
+ 
+ ###########################################################################
+ 2. PROPER NOUNS/CAPITALIZATION
+ ###########################################################################
+ 
+ • Amphetamine
+ Amphetamine is the name of the application and should always be capitalized as a proper noun. The word "Amphetamine" should never be translated to another language.
+ 
+ • Triggers
+ "Triggers" is a branded feature of Amphetamine. If possible, the term "Triggers" or "Trigger" should be translated as a proper noun, keeping its capitalization. If there is not a word in the target language that accurately represents the English word "Trigger(s)", please use a word that you feel best represents this feature. A possible English alternative could be something like "Automation".
+ 
+ • Quick Preferences
+ "Quick Preferences/Settings" is a branded feature of Amphetamine. The "Preferences/Settings" part of this feature should be translated to match macOS's default translation for this word in the target language. Capitalization of this feature should remain intact if possible. "Quick" should be translated to a word meaning fast/easy in the target language.
+ 
+ -------------------------------------------
+ EXAMPLE (SPANISH): "Preferencias Rápidas"
+ -------------------------------------------
+ 
+ • Drive Alive
+ Drive Alive is a branded feature of Amphetamine. While the target language's translation of this feature likely won't rhyme like it does in English, please be sure to keep the capitalization of this feature in place if possible.
+
+ 
+ ###########################################################################
+ 3. SARCASM/CHEEKINESS
+ ###########################################################################
+ 
+ In a few places, sarcasm is used, or Amphetamine appears to have a bit of a cheeky attitude. This type of humor may not translate well, and can be removed entirely if needed. Please replace the text you remove with a simple message that makes sense in the target language.
+ 
+ ---------------------------------------------
+ EXAMPLE: See key "warn_diag_reset_conf_body"
+ ---------------------------------------------
+ 
+ 
+ ###########################################################################
+ 4. IDIOMS
+ ###########################################################################
+ 
+ Some English phrases/idioms, may not make sense in other languages.
+ 
+ -----------------------------------------------------------------------
+ EXAMPLE: See "ww5_lbl_subtitle" = "Amphetamine is a labor of love."
+ -----------------------------------------------------------------------
+ 
+ The English idiom "labor of love" means "Work done for one's satisfaction rather than monetary reward."
+ 
+ If there is an idiom in the target language that has the same meaning, please feel free to substitute it. If no suitable idiom exists in the target language, please attempt to translate the English idiom's meaning as concisely as possible.
+ 
+ 
+ ###########################################################################
+ 5. CONCISENESS
+ ###########################################################################
+ 
+ Space is extremely limited in many parts of Amphetamine's user interface (UI). Being clear is greatly important, but conciseness is also critical. Without a doubt, some adjustments to Amphetamine's UI will be required to accommodate differences in word/sentence length across languages, but you can greatly reduce the number of adjustments needed by keeping your translation as concise as possible.
+ 
+ 
 */
 
-// BEGIN NEW STRINGS ADDED FOR v5.2.3
-// NOTE: "Closed-Display Mode" is translated as "Modo com Tela Fechada"
+// ---------------------------------------------------------------------------
+// BEGIN NEW STRINGS ADDED FOR v5.3
+"cdm_skip_script_button" = "Ignorar";
+"cdm_remind_me_script_button" = "Lembrar Mais Tarde";
+"cdm_anomaly_alert_ignore_button" = "Ignorar";
 
-"cdm_install_script_alert_title" = "Action Required For Closed-Display Mode on Apple Silicon";
+"install_script_folder_prompt" = "Selecionar Pasta de Scripts";
+"install_script_message" = "Selecione a pasta Usuário > Biblioteca > Application Scripts > com.if.Amphetamine";
 
-"cdm_install_script_alert_body" = "Due to hardware changes introduced with Apple Silicon, Closed-Display Mode has new requirements.\n\nTo be able to connect or disconnect your Mac's power adapter without interrupting the Closed-Display Mode session, Amphetamine needs to install and run a script whenever a Closed-Display Mode session begins or ends. The script must be installed in Amphetamine's Application Scripts folder.\n\nEach time the script runs, authentication will be required. The authentication prompt will say \"osascript wants to make changes.\" After you authenticate, the script will run. If you do not want to authenticate each Closed-Display Mode session, click the Skip button below.\n\nIf you skip installing the Closed-Display Mode script, you won't be asked about this again, and you may experience closed-display mode session interruptions when connecting or disconnecting your Mac's power adapter. If you select Skip but later want to install the script, go to Amphetamine Settings → General, click Reset Warnings and Dialogs, and start a Closed-Display Mode session.";
+"install_script_success_title" = "Script Instalado";
 
-"cdm_install_script_button" = "Install Script";
+"install_cdm_script_success_message" = "O script que ativa e desativa o repouso foi instalado com sucesso.\n\nTermine a sessão atual e comece uma nova.";
 
-"cdm_skip_script_button" = "Skip";
+"install_script_error_title" = "Script Não Instalado";
 
-"cdm_remind_me_script_button" = "Remind Me Later";
+"install_cdm_script_error_message" = "Ocorreu um erro. A pasta errada foi selecionada ou o arquivo de script não pôde ser copiado.";
 
-"cdm_anomaly_alert_title" = "Amphetamine detected an anomaly with your Mac's sleep settings.";
+"install_generic_script_success_message" = "O script foi instalado com sucesso.\n\nSe houver uma sessão ativa, termine‑a e comece uma nova.";
 
-"cdm_anomaly_alert_body" = "An Amphetamine session is not currently active, but your Mac appears to be configured to prevent sleep when in Closed-Display Mode. This can lead to unexpected battery drain and/or overheating.\n\nTo correct this issue, Amphetamine needs to run, and if necessary, install a script. You will be prompted to install the script, if needed, and then prompted to authenticate running the script.\n\nThis issue may have occurred due to a Amphetamine crashing during a Closed-Display Mode session, or by someone manually disabling sleep on your Mac.";
+"alert_get_amph_enhancer_button_title_m_app" = "Instalar Script de Processo de Descoberta";
 
-"cdm_anomaly_alert_ignore_button" = "Ignore";
+"help_app_picker_body_m" = "Para ver um app ou processo na lista, ele deve estar aberto. Use a opção “Não mostrar apps auxiliares ou processos” para filtrar a lista e incluir ou não esses itens. Apps auxiliares e processos podem não ter uma interface e, por muitas vezes, são executados em segundo plano.\n\nCaso um app ou processo não conste da lista, ele não está aberto ou a tecnologia de Sandbox de Apps do macOS impede que o Amphetamine o observe. Para contornar a limitação de sandbox, é preciso instalar um script de Processo de Descoberta que “vê” esses outros processos e os comunica ao Amphetamine.\n\nCaso tenha instalado o script de Processo de Descoberta a ainda assim não veja o app ou processo desejado (e tenha certeza de que ele esteja aberto), aguarde 10 segundos e clique no botão “↻” à direita do campo de busca para atualizar a lista.";
 
-"cdm_anomaly_alert_fix_button" = "Fix Issue";
+"criterion_help_app_body_m" = "Este critério será avaliado como verdadeiro apenas quando o app especificado estiver aberto no Mac.\n\nPara ver um app ou processo na lista, ele deve estar aberto. Use a opção “Não mostrar apps auxiliares ou processos” para filtrar a lista e incluir ou não esses itens. Apps auxiliares e processos podem não ter uma interface e, por muitas vezes, são executados em segundo plano.\n\nCaso um app ou processo não conste da lista, ele não está aberto ou a tecnologia de Sandbox de Apps do macOS impede que o Amphetamine o observe. Para contornar a limitação de sandbox, é preciso instalar um script de Processo de Descoberta que “vê” esses outros processos e os comunica ao Amphetamine.\n\nCaso tenha instalado o script de Processo de Descoberta a ainda assim não veja o app ou processo desejado (e tenha certeza de que ele esteja aberto), aguarde 10 segundos e clique no botão “↻” à direita do campo de busca para atualizar a lista.";
 
-"cdm_script_fail_alert_title" = "Closed-Display Mode Script Failure";
+// END NEW STRINGS ADDED FOR v5.3
+// ---------------------------------------------------------------------------
 
-"cdm_script_fail_alert_body_disable" = "Amphetamine attempted to run a script to disable Closed-Display Mode, but the script either wasn't authenticated successfully or it was cancelled.\n\nYour Mac may still be preventing sleep when the display is closed. This can lead to unexpected battery drain or overheating.\n\nWhen Amphetamine prompts you to fix this issue, it is highly recommended you choose \"Fix Issue.\" You'll be prompted to authenticate allowing \"osascript\" to make changes.";
 
-"cdm_script_fail_alert_body_enable" = "Amphetamine attempted to run a script to enable Closed-Display Mode, but the script either wasn't authenticated successfully or it was cancelled.\n\nYour Mac may still be allowing sleep when the display is closed.\n\nTo fix this issue, end the current session and start a new one. When prompted to allow \"osascript\" to make changes, follow the on-screen directions to successfully authenticate.";
+// ---------------------------------------------------------------------------
+// BEGIN NEW STRINGS ADDED FOR v5.3.1
 
-// END NEW STRINGS ADDED FOR v5.2.3
+// GENERAL
+
+// NSMENU ITEM TITLE
+"uninstall_script_menu_item" = "Desinstalar Scripts…";
+
+
+// POWER PROTECT
+"cdm_install_script_alert_title_new" = "Deseja instalar a Proteção de Energia?";
+
+"cdm_install_script_alert_body_new" = "A Proteção de Energia permite que você conecte ou desconecte o adaptador de alimentação do Mac com Apple Silicon ou outra fonte de energia (como uma tela que forneça energia) durante uma sessão com o Modo com Tela Fechada ativado.\n\nNão é necessário usar a Proteção de Energia em uma sessão, mas, sem a Proteção de Energia, o Mac pode entrar imediatamente em repouso quando você conectar ou desconectar o adaptador de alimentação do Mac ou outra fonte de energia durante uma sessão com o Modo com Tela Fechada ativado.\n\nO uso da Proteção de Energia requer a instalação de um script e de um perfil de configuração no Mac.\n\nDepois de instalar o perfil de configuração, estes comandos não exigirão mais uma senha de administrador para serem executados:\n\npmset -a disablesleep 1\npmset -a disablesleep 0\n\nOutros comandos que normalmente requerem o uso do Touch ID ou da senha de administrador para que sejam executados não serão alterados. O Amphetamine não salva nem armazena de outra forma a sua senha ou os dados do Touch ID durante esse processo.";
+
+"install_Power_Protect_success_title_new" = "Instalação da Proteção de Energia\n Passo 1 de 2 Concluído";
+
+"install_Power_Protect_success_message_new" = "A instalação do script da Proteção de Energia foi bem‑sucedida. Agora, você receberá um pedido para instalar o perfil de configuração da Proteção de Energia.\n\nUse o Touch ID ou digite a sua senha de administrador quando solicitada.";
+
+"install_Power_Protect_error_title" = "Proteção de Energia Não Instalada";
+"install_Power_Protect_error_message" = "Ocorreu um erro. Você deve selecionar a pasta ~/Application Scripts/com.if.Amphetamine.\n\nTente novamente ou contate o suporte para obter ajuda (clique no ícone do Amphetamine na barra de menus e selecione Feedback e Suporte → Contatar Suporte).";
+
+"power_protect_sudo_install_success_title" = "A Proteção de Energia Está Instalada";
+"power_protect_sudo_install_success_message" = "A instalação dos arquivos de configuração e script da Proteção de Energia foi bem‑sucedida.\n\nSe houver uma sessão ativa, termine‑a e recomece‑a.";
+
+"power_protect_sudo_install_fail_title" = "A Proteção de Energia Não Está Instalada";
+"power_protect_sudo_install_fail_message" = "A instalação do arquivo de configuração da Proteção de Energia falhou.\n\nContate o suporte para obter ajuda (clique no ícone do Amphetamine na barra de menus e selecione Feedback e Suporte → Contatar Suporte).";
+
+"cdm_install_script_button" = "Instalar";
+
+"cdm_script_fail_alert_title_new" = "Falha da Proteção de Energia";
+
+"cdm_script_fail_alert_body_enable_new" = "O Amphetamine não conseguiu ativar a Proteção de Energia em uma sessão do Modo com Tela Fechada.\n\nO Mac pode não entrar em repouso quando a tela estiver fechada, mas a conexão ou desconexão a uma fonte de energia externa pode fazer com que o Mac entre imediatamente em repouso.\n\nPara corrigir esse problema, termine a sessão atual e comece uma nova.\n\nCaso o problema persista, contate o suporte (clique no ícone do Amphetamine na barra de menus e selecione Feedback e Suporte → Contatar Suporte).";
+
+"cdm_script_fail_alert_body_disable_new" = "O Amphetamine não conseguiu desativar a Proteção de Energia.\n\nO Mac ainda pode estar impedindo o repouso mesmo sem uma sessão ativa. Isso pode levar ao esgotamento inesperado da bateria ou superaquecimento.\n\nQuando o Amphetamine pedir para corrigir esse problema, é altamente recomendável que você clique em “Desativar Proteção de Energia”.";
+
+"cdm_anomaly_alert_title" = "A Proteção de Energia está afetando os ajustes de repouso do Mac";
+
+"cdm_anomaly_alert_body_new" = "Uma sessão do Amphetamine não está ativada no momento, mas a Proteção de Energia está ativada e mantendo o Mac desperto. Isso pode levar ao esgotamento inesperado da bateria e/ou superaquecimento, especialmente no Modo com Tela Fechada.\n\nPara corrigir esse problema, o Amphetamine precisa desativar a Proteção de Energia e, se necessário, reinstalá‑la.\n\nEsse problema pode ter ocorrido devido ao encerramento ou falha do Amphetamine durante uma sessão do Modo com Tela Fechada, ou pelo repouso ter sido desativado manualmente no Mac.";
+
+"cdm_anomaly_alert_fix_button" = "Desativar Proteção de Energia";
+
+"update_Power_Protect_title" = "Atualização da Proteção de Energia";
+"update_Power_Protect_message" = "O script usado pela Proteção de Energia precisa ser atualizado.";
+
+"power_protect_update_script_button" = "Atualizar"; // NSOPENPANEL BUTTON TITLE
+
+"update_Power_Protect_success_title" = "Proteção de Energia Atualizada";
+"update_Power_Protect_success_message" = "Termine e recomece qualquer sessão que esteja usando a Proteção de Energia.";
+
+"update_Power_Protect_error_title" = "Proteção de Energia Não Atualizada";
+"update_Power_Protect_error_message" = "Ocorreu um erro. Você deve selecionar a pasta ~/Application Scripts/com.if.Amphetamine.\n\nReinicie o Amphetamine e tente novamente ou contate o suporte para obter ajuda (clique no ícone do Amphetamine na barra de menus e selecione Feedback e Suporte → Contatar Suporte).";
+
+
+// DEBUG MODE
+"debug_window_title" = "Console de Depuração do Amphetamine";
+"debug_column_header_souce" = "Fonte";
+"debug_column_header_time" = "Horário";
+"debug_colum_header_message" = "Mensagem";
+
+"statbar_mi_debugMode" = "Ativar Modo de Depuração";
+"pref_debug_bttn_enable" = "Ativar Modo de Depuração";
+"debug_window_bttn_export" = "Exportar Registro";
+"debug_window_clear_log" = "Limpar Registro";
+"debug_window_autoscroll_log" = "Rolagem automática"; // automatic scrolling
+
+"debug_mode_alert_title" = "O Modo de Depuração Está Ativado";
+"debug_mode_alert_body" = "O Modo de Depuração pode afetar o desempenho do Amphetamine.\n\nPara desativá‑lo, clique no ícone do Amphetamine na barra de menus, acesse Feedback e Suporte → Modo de Depuração e desmarque a opção “Ativar Modo de Depuração”.";
+
+"debug_save_prompt" = "Escolha onde salvar o arquivo de registro do Modo de Depuração:";
+"debug_save_success_title" = "Arquivo de registro exportado";
+"debug_save_success_message" = "Salvamento bem‑sucedido em %@"; // %@ will be the file path chosen by the user
+
+"debug_save_fail_title" = "A exportação falhou";
+"debug_save_fail_message" = "Tente novamente ou escolha outro local para salvar o arquivo.";
+
+
+// LOCATION SERVICES FOR MACOS SONOMA
+"location_services_disabled" = "Os Serviços de Localização não estão ativados";
+"locSrv_alert_title" = "O Amphetamine precisa de acesso ao Serviços de Localização";
+"locSrv_alert_message" = "A partir do macOS 14 Sonoma, apps que desejam obter o nome da rede Wi‑Fi precisam ter acesso aos Serviços de Localização. Você receberá um pedido para conceder acesso ao Amphetamine.\n\nCaso isso não aconteça, acesse  → Ajustes do Sistema → Privacidade e Segurança → Serviços de Localização e conceda acesso ao Amphetamine.";
+
+
+// LAUNCH AT LOGIN
+"amp_install_path_alert_title" = "O Amphetamine deve ficar na pasta Aplicativos";
+"amp_install_path_alert_message" = "Para que todas as funções do Amphetamine funcionem, ele precisa estar instalado na pasta Aplicativos.\n\nEncerre o Amphetamine e mova‑o para a pasta /Aplicativos. Alguns recursos (como a abertura ao iniciar a sessão) exigem isso.";
+
+
+// ROSETTA 2 WARNING
+"rosetta_warn_title" = "O Amphetamine está usando o Rosetta";
+"rosetta_warn_message" = "Este é um Mac com Apple Silicon, mas a versão do Amphetamine sendo usada é para Intel.\n\nIsso fará com que alguns recursos do Amphetamine não funcionem devidamente.\n\nPara corrigir esse problema, selecione o Amphetamine na pasta Aplicativos no Finder e escolha Arquivo → Obter Informações na barra de menus. Na janela de informações exibida, desmarque a opção “Abrir com Rosetta”, e encerre e reabra o Amphetamine.";
+
+
+// END NEW STRINGS ADDED FOR v5.3.1
+// ---------------------------------------------------------------------------
+
 
 // ---------------------------------------------------------------------------
 // GENERAL USE STRINGS
@@ -44,7 +278,8 @@
 "gen_use_app_name" = "Amphetamine";
 
 // THE NAME OF THE TARGET LANGUAGE
- "gen_use_locale" = "Portuguese Brazil";
+// EXAMPLE: PUT "SPANISH" HERE IF YOU ARE TRANSLATING INTO THE SPANISH LANGUAGE
+"gen_use_locale" = "Portuguese Brazil";
 
 // USED IN BUTTONS, MENUS
 "gen_use_end_session_cap" = "Terminar Sessão";
@@ -55,12 +290,14 @@
 // USED IN BUTTONS, MENUS
 "gen_use_cont_session_cap" = "Continuar Sessão";
 
-// NEW IN 5.1.2
+// USED IN MENU
+"gen_use_close_menu" = "Fechar Menu";
+
 // USED IN SENTENCES
 // EXAMPLE: THERE ARE 10 MINUTES REMAINING IN THIS SESSION.
 "gen_use_remaining" = "para terminar";
-// END IN 5.1.2
 
+// USED IN SENTENCES
 // EXAMPLE USAGE: BATTERY IS 100% 'CHARGED'
 "gen_use_charged" = "de carga";
 
@@ -200,6 +437,7 @@
 "session_time_extend" = "Estender sessão por";
 
 
+
 // ---------------------------------------------------------------------------
 // DELAYED START DURATIONS
 // USED PRIMARILY IN IN MENUS AS SELECTABLE ITEMS
@@ -283,8 +521,9 @@
 // ----- PREFERENCES WINDOW → GLOBAL
 // ---------------------------------------------------------------------------
 
-"pref_window_title" = "Preferências"; // 5.0.2
 "pref_window_title_13" = "Ajustes";
+"pref_window_title" = "Preferências"; // 5.0.2
+
 "pref_global_lbl_uses_default_duration" = "↳ Usa a Duração Padrão";
 "pref_global_bttn_screen_saver_exceptions" = "Exceções…";
 "scrn_svr_excpt_VNC" = "Conexões VNC/ARD/RDP"; // 5.1.2
@@ -307,8 +546,9 @@
 "pref_gen_bttn_hide_dock_icon" = "Ocultar o Amphetamine no Dock";
 "pref_gen_bttn_reduce_motion" = "Reduzir movimento";
 "pref_gen_bttn_reset_warnings" = "Redefinir Avisos e Diálogos";
+
+"pref_gen_bttn_reset_all_prefs_13" = "Redefinir Todos os Ajustes";
 "pref_gen_bttn_reset_all_prefs" = "Redefinir Todas as Preferências";
-"pref_gen_bttn_reset_all_prefs_13" = "Redefinir Todas as Ajustes";
 
 // PREFERENCES → GENERAL LABELS
 "pref_gen_lbl_quick_start" = "Começo de Sessão Rápido:";
@@ -346,14 +586,20 @@
 "help_message_other_title" = "Outros";
 
 // Body (macOS 10.14+) ** NOTE: DO NOT REMOVE '\n' **
+
+"help_message_other_body_post_highsierra_13" = "• Ocultar o Amphetamine no Dock\nSelecione esta opção para ocultar o ícone do Amphetamine no Dock. No macOS 10.15 e posteriores, o ícone aparecerá e desaparecerá automaticamente quando uma das janelas do Amphetamine for aberta (como a janela de Ajustes), mesmo se esta opção estiver ativada. O fechamento de todas as janelas abertas do Amphetamine fará com que o ícone no Dock desapareça novamente.\n\n• Reduzir movimento\nSelecione esta opção para reduzir o uso de animações na interface do Amphetamine.\n\nClique em “Redefinir Avisos e Diálogos” para voltar a mostrar mensagens de avisos e outros diálogos onde a opção “Não mostrar novamente” tenha sido selecionada.\n\nClique em “Redefinir Todos os Ajustes” para retornar o Amphetamine ao estado padrão (todos os ajustes, incluindo Acionadores, serão perdidos).";
+
 "help_message_other_body_post_highsierra" = "• Ocultar o Amphetamine no Dock\nSelecione esta opção para ocultar o ícone do Amphetamine no Dock. No macOS 10.15 e posteriores, o ícone aparecerá e desaparecerá automaticamente quando uma das janelas do Amphetamine for aberta (como a janela de Preferências), mesmo se esta opção estiver ativada. O fechamento de todas as janelas abertas do Amphetamine fará com que o ícone no Dock desapareça novamente.\n\nNo macOS 10.14 e anteriores, pode ser necessário desativar a opção “Mostrar aplicativos recentes no Dock”; para isso, acesse Preferências do Sistema → Dock para remover o Amphetamine do Dock por completo.\n\n• Reduzir movimento\nSelecione esta opção para reduzir o uso de animações na interface do Amphetamine.\n\nClique em “Redefinir Avisos e Diálogos” para voltar a mostrar mensagens de avisos e outros diálogos onde a opção “Não mostrar novamente” tenha sido selecionada.\n\nClique em “Redefinir Todas as Preferências” para retornar o Amphetamine ao estado padrão (todas as preferências, incluindo Acionadores, serão perdidas).";
 
-"help_message_other_body_post_highsierra_13" = "• Ocultar o Amphetamine no Dock\nSelecione esta opção para ocultar o ícone do Amphetamine no Dock. No macOS 10.15 e posteriores, o ícone aparecerá e desaparecerá automaticamente quando uma das janelas do Amphetamine for aberta (como a janela de Ajustes), mesmo se esta opção estiver ativada. O fechamento de todas as janelas abertas do Amphetamine fará com que o ícone no Dock desapareça novamente.\n\nNo macOS 10.14 e anteriores, pode ser necessário desativar a opção “Mostrar aplicativos recentes no Dock”; para isso, acesse Ajustes do Sistema → Dock para remover o Amphetamine do Dock por completo.\n\n• Reduzir movimento\nSelecione esta opção para reduzir o uso de animações na interface do Amphetamine.\n\nClique em “Redefinir Avisos e Diálogos” para voltar a mostrar mensagens de avisos e outros diálogos onde a opção “Não mostrar novamente” tenha sido selecionada.\n\nClique em “Redefinir Todas as Ajustes” para retornar o Amphetamine ao estado padrão (todas as ajustes, incluindo Acionadores, serão perdidas).";
+
 
 // Body (macOS 10.11 - 10.13) ** NOTE: DO NOT REMOVE '\n' **
+
+"help_message_other_body_pre_mojave_13" = "• Ocultar o Amphetamine no Dock\nSelecione esta opção para ocultar o ícone do Amphetamine no Dock.\n\n• Usar cor para representar estado nos Ajustes Rápidas\nSelecione esta opção para usar um círculo colorido para indicar o estado de cada item nos Ajustes Rápidos (verde = ativado, vermelho = desativado). Desmarque esta opção para usar uma imagem que não se baseia em cor (✓ = ativado, ✗ = desativado).\n\n• Reduzir movimento\nSelecione esta opção para reduzir o uso de animações na interface do Amphetamine.\n\nClique em “Redefinir Avisos e Diálogos” para voltar a mostrar mensagens de avisos e outros diálogos onde a opção “Não mostrar novamente” tenha sido selecionada.\n\nClique em “Redefinir Todos os Ajustes” para retornar o Amphetamine ao estado padrão (todos os ajustes, incluindo Acionadores, serão perdidos).";
+
 "help_message_other_body_pre_mojave" = "• Ocultar o Amphetamine no Dock\nSelecione esta opção para ocultar o ícone do Amphetamine no Dock.\n\n• Usar cor para representar estado nas Preferências Rápidas\nSelecione esta opção para usar um círculo colorido para indicar o estado de cada item nas Preferências Rápidas (verde = ativado, vermelho = desativado). Desmarque esta opção para usar uma imagem que não se baseia em cor (✓ = ativado, ✗ = desativado).\n\n• Reduzir movimento\nSelecione esta opção para reduzir o uso de animações na interface do Amphetamine.\n\nClique em “Redefinir Avisos e Diálogos” para voltar a mostrar mensagens de avisos e outros diálogos onde a opção “Não mostrar novamente” tenha sido selecionada.\n\nClique em “Redefinir Todas as Preferências” para retornar o Amphetamine ao estado padrão (todas as preferências, incluindo Acionadores, serão perdidas).";
 
-"help_message_other_body_pre_mojave_13" = "• Ocultar o Amphetamine no Dock\nSelecione esta opção para ocultar o ícone do Amphetamine no Dock.\n\n• Usar cor para representar estado nas Ajustes Rápidas\nSelecione esta opção para usar um círculo colorido para indicar o estado de cada item nas Ajustes Rápidas (verde = ativado, vermelho = desativado). Desmarque esta opção para usar uma imagem que não se baseia em cor (✓ = ativado, ✗ = desativado).\n\n• Reduzir movimento\nSelecione esta opção para reduzir o uso de animações na interface do Amphetamine.\n\nClique em “Redefinir Avisos e Diálogos” para voltar a mostrar mensagens de avisos e outros diálogos onde a opção “Não mostrar novamente” tenha sido selecionada.\n\nClique em “Redefinir Todas as Ajustes” para retornar o Amphetamine ao estado padrão (todas as ajustes, incluindo Acionadores, serão perdidas).";
+
 
 
 
@@ -361,13 +607,13 @@
 
 
 // ---------------------------------------------------------------------------
-// ----- PREFERENCES WINDOW → SESSIONS TAB → NON-TRIGGER SESSIONS SECTION
+// ----- PREFERENCES WINDOW → SESSION DEFAULTS TAB
 // ---------------------------------------------------------------------------
 
 // PREFERENCES WINDOW TOOLBAR ITEM LABEL
 "prefs_tb_sess" = "Padrões da Sessão";
 
-// PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS BUTTONS
+// PREFERENCES → SESSIONS DEFAULTS BUTTONS
 "pref_sess_nt_button_title" = "Sessões sem Acionador";
 "pref_sess_nt_bttn_default_duration_edit" = "Editar";
 "pref_sess_nt_bttn_end_session_force_sleep" = "Terminar sessão quando o repouso do Mac for forçado";
@@ -382,7 +628,7 @@
 "pref_sess_nt_bttn_endtime_timer" = "Usar timer"; // v5.0.2
 "pref_sess_nt_bttn_endtime_sysclock" = "Usar relógio do sistema"; //v5.0.2
 
-// PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS LABELS
+// PREFERENCES → SESSION DEFAULTS LABELS
 "pref_sess_nt_lbl_dd" = "Duração Padrão:";
 "pref_sess_nt_lbl_end_time_calc" = "Cálculo do Término:";
 "pref_sess_nt_lbl_forced_sleep" = "Repouso Forçado:";
@@ -390,7 +636,7 @@
 "pref_sess_nt_lbl_cdm" = "Modo com Tela Fechada:";
 "pref_sess_nt_lbl_screen_saver" = "Protetor de Tela:";
 "pref_sess_nt_lbl_battery" = "Bateria:";
-"pref_sess_nt_lbl_pwr_adptr" = "Alimentação:";
+"pref_sess_nt_lbl_pwr_adptr" = "Adaptador de Alimentação:";
 "pref_sess_nt_lbl_cust_dd_enter" = "Digite o tempo da nova duração:";
 
 // OTHER STRINGS
@@ -408,9 +654,9 @@
 "pref_sess_nt_end_when" = "Terminar sessão quando:";
 
 // USED IN SENTENCE; EXAMPLE: "End session when: 'not connected to power adapter' "
-"pref_sess_nt_ac_not_connected" = "não conectado à alimentação";
-"pref_sess_nt_ac_not_connected_cap" = "Não conectado à alimentação";
-"pref_sess_nt_ac_connected" = "conectado à alimentação";
+"pref_sess_nt_ac_not_connected" = "não conectada à alimentação";
+"pref_sess_nt_ac_not_connected_cap" = "Não conectada à alimentação";
+"pref_sess_nt_ac_connected" = "conectada à alimentação";
 
 // USED IN SENTENCE; EXAMPLE: " 'End session if charge (%) is below: ' 10%"
 // ** NOTE: LEAVE SPACE CHAR AT END OF STRING **
@@ -419,7 +665,7 @@
 // ---------------------------------------------------------------------------
 // (?) BUTTON MENU ITEMS
 
-// ----- PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS → Default Duration Help Message
+// ----- PREFERENCES → SESSION DEFAULTS → Default Duration Help Message
 
 // Title
 "help_message_default_duration_title" = "Duração Padrão";
@@ -427,7 +673,7 @@
 // Body
 "help_message_default_duration_body" = "A Duração Padrão é usada pelo Amphetamine quando a duração da sessão não é fornecida de outra forma. Exemplos disso incluem: quando uma sessão é começada ao abrir o app ou ao clicar no ícone do Amphetamine na barra de menus.";
 
-// ----- PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS → End Time Calculation Help Message
+// ----- PREFERENCES → SESSION DEFAULTS → End Time Calculation Help Message
 
 // Title
 "help_message_end_time_cal_title" = "Cálculo do Término";
@@ -435,7 +681,7 @@
 // Body ** NOTE: DO NOT REMOVE '\n' **
 "help_message_end_time_cal_body" = "O término da sessão pode ser calculado por um timer ou pelo relógio do sistema.\n\nDigamos que você selecione “Usar timer” e comece uma sessão de 3 horas. Imediatamente depois disso, você coloca o Mac em repouso por 2 horas. Quando o Mac despertar, a sessão ainda terá 3 horas restantes. Isso acontece porque o timer é pausado enquanto o Mac está em repouso.\n\nNo mesmo cenário descrito acima, se você tivesse selecionado “Usar relógio do sistema”, apenas 1 hora restaria na sessão. Isso acontece porque 2 horas teriam se passado no relógio do sistema enquanto o Mac estava em repouso.";
 
-// ----- PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS → Forced Sleep Help Message
+// ----- PREFERENCES → SESSION DEFAULTS → Forced Sleep Help Message
 
 // Title
 "help_message_forced_sleep_title" = "Repouso Forçado";
@@ -443,27 +689,30 @@
 // Body
 "help_message_forced_sleep_body" = "Selecione esta opção para terminar automaticamente qualquer sessão sem Acionador que force o repouso do Mac. O repouso forçado abrange situações onde uma ação é tomada para colocar o Mac em repouso, como ao selecionar  → Repouso ou usar um atalho de teclado.";
 
-// ----- PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS → Display Sleep Help Message
+// ----- PREFERENCES → SESSION DEFAULTS → Display Sleep Help Message
 
 // Title
 "help_message_display_sleep_title" = "Repouso da Tela";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
-"help_message_display_sleep_body" = "Selecione esta opção caso deseje que a tela do Mac entre em repouso durante uma sessão. Se você permitir o repouso da tela, ela entrará em repouso ou será desligada depois do tempo definido em Preferências do Sistema → Economizador de Energia.\n\nNote que esta preferência afeta apenas sessões sem Acionador. Caso deseje permitir que a tela do Mac entre em repouso em sessões com Acionador, configure cada Acionador individualmente para atingir esse objetivo.";
-
 "help_message_display_sleep_body_13" = "Selecione esta opção caso deseje que a tela do Mac entre em repouso durante uma sessão. Se você permitir o repouso da tela, ela entrará em repouso ou será desligada depois do tempo definido em Ajustes do Sistema → Economizador de Energia.\n\nNote que esta preferência afeta apenas sessões sem Acionador. Caso deseje permitir que a tela do Mac entre em repouso em sessões com Acionador, configure cada Acionador individualmente para atingir esse objetivo.";
 
-// ----- PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS → Closed-Display Mode Help Message
+"help_message_display_sleep_body" = "Selecione esta opção caso deseje que a tela do Mac entre em repouso durante uma sessão. Se você permitir o repouso da tela, ela entrará em repouso ou será desligada depois do tempo definido em Preferências do Sistema → Economizador de Energia.\n\nNote que esta preferência afeta apenas sessões sem Acionador. Caso deseje permitir que a tela do Mac entre em repouso em sessões com Acionador, configure cada Acionador individualmente para atingir esse objetivo.";
+
+
+
+// ----- PREFERENCES → SESSION DEFAULTS → Closed-Display Mode Help Message
 
 // Title
 "help_message_closed_display_title" = "Modo com Tela Fechada";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
-"help_message_closed_display_body" = "Desmarque esta opção caso deseje que o Amphetamine mantenha o Mac desperto enquanto a tela estiver fechada.\n\nGeralmente, uma tela, teclado e mouse externos, além de um adaptador de alimentação, devem estar conectados ao Mac para que o Modo com Tela Fechada seja ativado. O Amphetamine pode substituir temporariamente esses requisitos e impedir que o Mac entre em repouso ao fechar a tela.\n\nEsta opção não estará disponível se o Mac for incompatível com este recurso.\n\nEsta opção afeta apenas sessões sem Acionador. Caso deseje ativar este recurso em sessões com Acionador, acesse Preferências → Acionadores e edite cada Acionador ao qual deseje adicionar este recurso.\n\nAo usar este recurso, é recomendável configurar os avisos de modo com tela fechada em Preferências → Notificações → Modo com Tela Fechada.";
-
 "help_message_closed_display_body_13" = "Desmarque esta opção caso deseje que o Amphetamine mantenha o Mac desperto enquanto a tela estiver fechada.\n\nGeralmente, uma tela, teclado e mouse externos, além de um adaptador de alimentação, devem estar conectados ao Mac para que o Modo com Tela Fechada seja ativado. O Amphetamine pode substituir temporariamente esses requisitos e impedir que o Mac entre em repouso ao fechar a tela.\n\nEsta opção não estará disponível se o Mac for incompatível com este recurso.\n\nEsta opção afeta apenas sessões sem Acionador. Caso deseje ativar este recurso em sessões com Acionador, acesse Ajustes → Acionadores e edite cada Acionador ao qual deseje adicionar este recurso.\n\nAo usar este recurso, é recomendável configurar os avisos de modo com tela fechada em Ajustes → Notificações → Modo com Tela Fechada.";
 
-// ----- PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS → Screen Saver Help Message
+"help_message_closed_display_body" = "Desmarque esta opção caso deseje que o Amphetamine mantenha o Mac desperto enquanto a tela estiver fechada.\n\nGeralmente, uma tela, teclado e mouse externos, além de um adaptador de alimentação, devem estar conectados ao Mac para que o Modo com Tela Fechada seja ativado. O Amphetamine pode substituir temporariamente esses requisitos e impedir que o Mac entre em repouso ao fechar a tela.\n\nEsta opção não estará disponível se o Mac for incompatível com este recurso.\n\nEsta opção afeta apenas sessões sem Acionador. Caso deseje ativar este recurso em sessões com Acionador, acesse Preferências → Acionadores e edite cada Acionador ao qual deseje adicionar este recurso.\n\nAo usar este recurso, é recomendável configurar os avisos de modo com tela fechada em Preferências → Notificações → Modo com Tela Fechada.";
+
+
+// ----- PREFERENCES → SESSION DEFAULTS → Screen Saver Help Message
 
 // Title
 "help_message_screen_saver_title" = "Protetor de Tela";
@@ -471,17 +720,19 @@
 // Body
 "help_message_screen_saver_body" = "Selecione esta opção caso deseje que o protetor de tela do Mac funcione durante sessões sem Acionador. Use o controle deslizante para selecionar o limite de tempo antes de iniciar o protetor de tela. Durante sessões sem Acionador, o Amphetamine acompanhará o tempo de ociosidade do Mac. Se esse tempo passar do limite definido, o Amphetamine iniciará o protetor de tela.\n\nVocê pode clicar em Exceções para adicionar apps a uma lista de exceções. Se um app nessa lista estiver aberto no Mac, o Amphetamine não iniciará o protetor de tela. Isso pode ser útil ao assistir a um vídeo, ler um e‑book, etc.\n\nNote que esta opção afeta apenas sessões sem Acionador. Caso deseje permitir que o protetor de tela do Mac funcione em sessões com Acionador, configure cada Acionador individualmente para atingir esse objetivo.";
 
-// ----- PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS → Battery Help Message
+// ----- PREFERENCES → SESSION DEFAULTS → Battery Help Message
 
 // Title
 "help_message_battery_title" = "Bateria";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
-"help_message_battery_body" = "• Terminar sessão se carga (%) estiver abaixo de\nSelecione esta opção caso deseje que o Amphetamine termine automaticamente as sessões sem Acionador quando a bateria do Mac estiver abaixo do limite definido com o controle deslizante. Mova o controle para a extremidade direita para terminar sessões sempre que o adaptador de alimentação não estiver conectado.\n• Avisar antes de terminar sessão\n\nSelecione esta opção caso deseje receber um aviso antes que o Amphetamine termine uma sessão automaticamente devido à pouca carga da bateria. Caso deseje, você pode optar por ignorar tal fato e continuar a sessão.\n\n• Ignorar carga (%) se estiver conectado\nSelecione esta opção caso deseje que o Amphetamine não termine automaticamente as sessões devido à pouca carga da bateria enquanto o adaptador de alimentação do Mac estiver conectado.\n\nNote que estas opções afetam apenas sessões sem Acionador. Caso deseje que as sessões com Acionador considerem a carga da bateria do Mac como fator, adicione um critério de Energia ao Acionador.";
-
 "help_message_battery_body_13" = "• Terminar sessão se carga (%) estiver abaixo de\nSelecione esta opção caso deseje que o Amphetamine termine automaticamente as sessões sem Acionador quando a bateria do Mac estiver abaixo do limite definido com o controle deslizante. Mova o controle para a extremidade direita para terminar sessões sempre que o adaptador de alimentação não estiver conectado.\n• Avisar antes de terminar sessão\n\nSelecione esta opção caso deseje receber um aviso antes que o Amphetamine termine uma sessão automaticamente devido à pouca carga da bateria. Caso deseje, você pode optar por ignorar tal fato e continuar a sessão.\n\n• Ignorar carga (%) se estiver conectado\nSelecione esta opção caso deseje que o Amphetamine não termine automaticamente as sessões devido à pouca carga da bateria enquanto o adaptador de alimentação do Mac estiver conectado.\n\nNote que estas opções afetam apenas sessões sem Acionador. Caso deseje que as sessões com Acionador considerem a carga da bateria do Mac como fator, adicione um critério de Energia ao Acionador.";
 
-// ----- PREFERENCES → SESSIONS → NON-TRIGGER SESSIONS → Power Adapter Help Message
+"help_message_battery_body" = "• Terminar sessão se carga (%) estiver abaixo de\nSelecione esta opção caso deseje que o Amphetamine termine automaticamente as sessões sem Acionador quando a bateria do Mac estiver abaixo do limite definido com o controle deslizante. Mova o controle para a extremidade direita para terminar sessões sempre que o adaptador de alimentação não estiver conectado.\n• Avisar antes de terminar sessão\n\nSelecione esta opção caso deseje receber um aviso antes que o Amphetamine termine uma sessão automaticamente devido à pouca carga da bateria. Caso deseje, você pode optar por ignorar tal fato e continuar a sessão.\n\n• Ignorar carga (%) se estiver conectado\nSelecione esta opção caso deseje que o Amphetamine não termine automaticamente as sessões devido à pouca carga da bateria enquanto o adaptador de alimentação do Mac estiver conectado.\n\nNote que estas opções afetam apenas sessões sem Acionador. Caso deseje que as sessões com Acionador considerem a carga da bateria do Mac como fator, adicione um critério de Energia ao Acionador.";
+
+
+
+// ----- PREFERENCES → SESSION DEFAULTS → Power Adapter Help Message
 
 // Title
 "help_message_power_adapter_title" = "Alimentação";
@@ -494,12 +745,11 @@
 
 
 // ---------------------------------------------------------------------------
-// ----- PREFERENCES → SESSIONS TAB → ALL SESSIONS SECTION
+// ----- PREFERENCES → SYSTEM CONTROL TAB
 // ---------------------------------------------------------------------------
 
-// PREFERENCES → SESSIONS → ALL SESSIONS BUTTONS
+// PREFERENCES → SYSTEM CONTROL BUTTONS
 "prefs_tb_sys_cntrl" = "Controle do Sistema";
-"pref_sess_as_button_title" = "Todas as Sessões";
 "pref_sess_as_bttn_lck_scrn_pt1" = "Bloquear tela após";
 "pref_sess_as_bttn_lck_scrn_pt2" = "de inatividade";
 "pref_sess_as_bttn_lck_scrn_use_cursor" = "Usar movimento do cursor para determinar inatividade";
@@ -512,10 +762,10 @@
 "pref_sess_as_bttn_cursor_stop_pt2" = "de inatividade";
 "pref_sess_as_bttn_fast_usr_switch" = "Terminar sessão ao trocar de conta";
 
-// PREFERENCES → SESSIONS → ALL SESSIONS LABELS
+// PREFERENCES → SYSTEM CONTROL LABELS
 "pref_sess_as_lbl_cursor_speed" = "Velocidade do Cursor:";
-"pref_sess_as_lbl_cursor_speed_fast" =  "Rápida";
-"pref_sess_as_lbl_cursor_speed_slow" =  "Lenta";
+"pref_sess_as_lbl_cursor_speed_fast" = "Rápida";
+"pref_sess_as_lbl_cursor_speed_slow" = "Lenta";
 "pref_sess_as_lbl_cursor_speed_warn" = "A movimentação mais lenta aumenta levemente o uso da CPU";
 "pref_sess_as_lbl_lck_scrn" = "Bloquear Tela:";
 "pref_sess_as_lbl_cursor" = "Cursor:";
@@ -524,25 +774,26 @@
 // ---------------------------------------------------------------------------
 // (?) BUTTON MENU ITEMS
 
-// ----- PREFERENCES → SESSIONS → ALL SESSIONS → Lock Screen Help Message
+// ----- PREFERENCES → SYSTEM CONTROL → Lock Screen Help Message
 
 // Title
 "help_message_lock_screen_title" = "Bloquear Tela";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
-"help_message_lock_screen_body" = "• Bloquear tela após [tempo] de inatividade\nSelecione esta opção para que o Amphetamine bloqueie a tela do Mac após o período de inatividade especificado. O Amphetamine tentará bloquear a tela apenas se houver uma sessão ativa. Para controlar quando a tela é bloqueada quando não há uma sessão ativa, acesse Preferências do Sistema → Segurança e Privacidade → Geral.\n\n• Usar movimento do cursor para determinar inatividade\nSelecione esta opção para que o Amphetamine considere o movimento do cursor/mouse, e não apenas o relógio de ociosidade do sistema, ao decidir quando bloquear a tela. Este recurso pode ser útil ao usar VNC/ARD/RDP para acessar o Mac remotamente.\n\n• Bloquear tela imediatamente após fechá-la\nSelecione esta opção para que o Amphetamine bloqueie a tela do Mac imediatamente após ela ser fechada. Este recurso funciona apenas se houver uma sessão ativa com o Modo com Tela Fechada ativado. Esta opção não estará disponível se o Mac for incompatível com este recurso.";
-
 "help_message_lock_screen_body_13" = "• Bloquear tela após [tempo] de inatividade\nSelecione esta opção para que o Amphetamine bloqueie a tela do Mac após o período de inatividade especificado. O Amphetamine tentará bloquear a tela apenas se houver uma sessão ativa. Para controlar quando a tela é bloqueada quando não há uma sessão ativa, acesse Ajustes do Sistema → Segurança e Privacidade → Geral.\n\n• Usar movimento do cursor para determinar inatividade\nSelecione esta opção para que o Amphetamine considere o movimento do cursor/mouse, e não apenas o relógio de ociosidade do sistema, ao decidir quando bloquear a tela. Este recurso pode ser útil ao usar VNC/ARD/RDP para acessar o Mac remotamente.\n\n• Bloquear tela imediatamente após fechá-la\nSelecione esta opção para que o Amphetamine bloqueie a tela do Mac imediatamente após ela ser fechada. Este recurso funciona apenas se houver uma sessão ativa com o Modo com Tela Fechada ativado. Esta opção não estará disponível se o Mac for incompatível com este recurso.";
 
-// ----- PREFERENCES → SESSIONS → ALL SESSIONS → Cursor Help Message
+"help_message_lock_screen_body" = "• Bloquear tela após [tempo] de inatividade\nSelecione esta opção para que o Amphetamine bloqueie a tela do Mac após o período de inatividade especificado. O Amphetamine tentará bloquear a tela apenas se houver uma sessão ativa. Para controlar quando a tela é bloqueada quando não há uma sessão ativa, acesse Preferências do Sistema → Segurança e Privacidade → Geral.\n\n• Usar movimento do cursor para determinar inatividade\nSelecione esta opção para que o Amphetamine considere o movimento do cursor/mouse, e não apenas o relógio de ociosidade do sistema, ao decidir quando bloquear a tela. Este recurso pode ser útil ao usar VNC/ARD/RDP para acessar o Mac remotamente.\n\n• Bloquear tela imediatamente após fechá-la\nSelecione esta opção para que o Amphetamine bloqueie a tela do Mac imediatamente após ela ser fechada. Este recurso funciona apenas se houver uma sessão ativa com o Modo com Tela Fechada ativado. Esta opção não estará disponível se o Mac for incompatível com este recurso.";
+
+
+// ----- PREFERENCES → SYSTEM CONTROL → Cursor Help Message
 
 // Title
 "help_message_cursor_title" = "Cursor";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
-"help_message_cursor_body" = "• Mover cursor a cada [tempo]\nSelecione esta opção e escolha um intervalo e um limite de inatividade para que o Amphetamine mova o cursor do mouse durante a sessão. Este recurso aplica-se a sessões com ou sem Acionador. Note que o cursor não será movido se o protetor de tela do Mac estiver ativado. O movimento do cursor impedirá que a tela entre em repouso mesmo se a opção “Permitir repouso da tela” estiver ativada para uma sessão.\n\n• Parar de mover cursor após [tempo] de inatividade\nSelecione esta opção para que o movimento do cursor seja interrompido após o limite especificado. A interrupção do movimento do cursor permitirá que a tela do Mac entre em repouso se a opção “Permitir repouso da tela” estiver ativada para uma sessão.";
+"help_message_cursor_body" = "• Mover cursor a cada [tempo]\nSelecione esta opção e escolha um intervalo e um limite de inatividade para que o Amphetamine mova o cursor do mouse durante a sessão. Este recurso é aplicado a sessões com ou sem Acionador. Note que o cursor não será movido se o protetor de tela do Mac estiver ativado. O movimento do cursor impedirá que a tela entre em repouso mesmo se a opção “Permitir repouso da tela” estiver ativada para uma sessão.\n\n• Parar de mover cursor após [tempo] de inatividade\nSelecione esta opção para que o movimento do cursor seja interrompido após o limite especificado. A interrupção do movimento do cursor permitirá que a tela do Mac entre em repouso se a opção “Permitir repouso da tela” estiver ativada para uma sessão.";
 
-// ----- PREFERENCES → SESSIONS → ALL SESSIONS → Fast User Switching Help Message
+// ----- PREFERENCES → SYSTEM CONTROL → Fast User Switching Help Message
 
 // Title
 "help_message_fast_user_switch_title" = "Troca Rápida de Usuário";
@@ -643,9 +894,10 @@
 "help_message_start_end_session_title" = "Começar ou Terminar Sessão";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
+"help_message_start_end_session_body_13" = "Use este atalho para começar ou terminar uma sessão. A Duração Padrão (definida em Ajustes → Padrões da Sessão → Duração Padrão) será usada para a duração da sessão.\n\nApós gravar a combinação de teclas deste atalho, você poderá acessar esta função do Amphetamine independentemente de onde estiver no macOS. O Amphetamine não precisa estar em primeiro plano, embora precise estar aberto.\n\nSe as teclas desejadas não puderem ser gravadas, isso significa que elas já estão sendo usadas por um outro app.";
+
 "help_message_start_end_session_body" = "Use este atalho para começar ou terminar uma sessão. A Duração Padrão (definida em Preferências → Padrões da Sessão → Duração Padrão) será usada para a duração da sessão.\n\nApós gravar a combinação de teclas deste atalho, você poderá acessar esta função do Amphetamine independentemente de onde estiver no macOS. O Amphetamine não precisa estar em primeiro plano, embora precise estar aberto.\n\nSe as teclas desejadas não puderem ser gravadas, isso significa que elas já estão sendo usadas por um outro app.";
 
-"help_message_start_end_session_body_13" = "Use este atalho para começar ou terminar uma sessão. A Duração Padrão (definida em Ajustes → Padrões da Sessão → Duração Padrão) será usada para a duração da sessão.\n\nApós gravar a combinação de teclas deste atalho, você poderá acessar esta função do Amphetamine independentemente de onde estiver no macOS. O Amphetamine não precisa estar em primeiro plano, embora precise estar aberto.\n\nSe as teclas desejadas não puderem ser gravadas, isso significa que elas já estão sendo usadas por um outro app.";
 
 // ----- PREFERENCES → HOT KEYS → Start Session Help Message
 
@@ -709,7 +961,7 @@
 "pref_notif_bttn_cdm_play_warning" = "Reproduzir som de aviso de tela fechada";
 "pref_notif_bttn_cdm_repeat_warning" = "Repetir som a cada";
 "pref_notif_bttn_cdm_change_vol" = "Definir momentaneamente volume do sistema em";
-"pref_notif_bttn_cdm_change_vol_message" = "A ativação deste recurso fará com que o som de aviso seja reproduzido pela saída de som padrão ao invés da saída de Efeitos Sonoros.";
+"pref_notif_bttn_cdm_change_vol_message" = "A ativação deste recurso fará com que o som de aviso seja reproduzido pela saída de som padrão em vez da saída de Efeitos Sonoros.";
 "pref_notif_bttn_notif_remove" = "Remover notificações após mostrá-las";
 
 // PREFERENCES → NOTIFICATIONS LABELS
@@ -889,7 +1141,7 @@
 "trig_config_lbl_criteria_desc" = "Cada Acionador criado pode usar uma instância de cada critério. Todos os critérios devem ser avaliados como verdadeiros para que o Acionador seja ativado.";
 "trig_config_lbl_criteria_edit" = "Clique duas vezes em um critério para editá-lo";
 "trig_config_lbl_add_opt" = "Opções Adicionais";
-"trig_config_lbl_add_opt_desc" = "Opções adicionais que aplicam-se apenas a este Acionador.";
+"trig_config_lbl_add_opt_desc" = "Opções adicionais que são aplicadas apenas a este Acionador.";
 "trig_config_bttn_disp_sleep" = "Permitir repouso da tela";
 "trig_config_bttn_cdm" = "Permitir repouso do sistema com tela fechada";
 "trig_config_bttn_scrn_svr" = "Permitir protetor de tela após:";
@@ -907,9 +1159,12 @@
 "help_trigger_config_title" = "Configuração do Acionador";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
+"help_trigger_config_body_13" = "Nome\nDê um nome memorável ao Acionador. O nome do Acionador será usado em notificações e nos detalhes da sessão no menu do Amphetamine (se essas opções estiverem ativadas).\n\nCritérios\nO Acionador pode usar uma instância de cada critério. Para adicionar um novo critério, clique no botão “+” e selecione um critério. Para remover um critério, selecione-o na lista de critérios e clique no botão “−”.\n\nOpções Adicionais\nCada Acionador criado pode ser configurado independentemente para permitir ou impedir o repouso da tela, a ativação do protetor de tela e o repouso do Mac com a tela fechada.";
+
 "help_trigger_config_body" = "Nome\nDê um nome memorável ao Acionador. O nome do Acionador será usado em notificações e nos detalhes da sessão no menu do Amphetamine (se essas opções estiverem ativadas).\n\nCritérios\nO Acionador pode usar uma instância de cada critério. Para adicionar um novo critério, clique no botão “+” e selecione um critério. Para remover um critério, selecione-o na lista de critérios e clique no botão “−”.\n\nOpções Adicionais\nCada Acionador criado pode ser configurado independentemente para permitir ou impedir o repouso da tela, a ativação do protetor de tela e o repouso do Mac com a tela fechada.";
 
-"help_trigger_config_body_13" = "Nome\nDê um nome memorável ao Acionador. O nome do Acionador será usado em notificações e nos detalhes da sessão no menu do Amphetamine (se essas opções estiverem ativadas).\n\nCritérios\nO Acionador pode usar uma instância de cada critério. Para adicionar um novo critério, clique no botão “+” e selecione um critério. Para remover um critério, selecione-o na lista de critérios e clique no botão “−”.\n\nOpções Adicionais\nCada Acionador criado pode ser configurado independentemente para permitir ou impedir o repouso da tela, a ativação do protetor de tela e o repouso do Mac com a tela fechada.";
+
+
 
 
 
@@ -1104,9 +1359,10 @@
 "criterion_help_audio_title" = "Critério de Saída de Áudio";
 
 // Body
+"criterion_help_audio_body_13" = "Este critério será avaliado como verdadeiro apenas quando a saída de áudio especificada for definida como a saída atual do Mac.\n\nA saída de áudio pode ser configurada em Ajustes do Sistema → Som → Saída.";
+
 "criterion_help_audio_body" = "Este critério será avaliado como verdadeiro apenas quando a saída de áudio especificada for definida como a saída atual do Mac.\n\nA saída de áudio pode ser configurada em Preferências do Sistema → Som → Saída.";
 
-"criterion_help_audio_body_13" = "Este critério será avaliado como verdadeiro apenas quando a saída de áudio especificada for definida como a saída atual do Mac.\n\nA saída de áudio pode ser configurada em Ajustes do Sistema → Som → Saída.";
 
 
 // ----- Criterion Bluetooth Help Message
@@ -1115,9 +1371,10 @@
 "criterion_help_bluetooth_title" = "Critério de Dispositivo Bluetooth";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
+"criterion_help_bluetooth_body_13" = "Este critério será avaliado como verdadeiro apenas quando o dispositivo Bluetooth especificado estiver conectado ao Mac. Apenas dispositivos Bluetooth já emparelhados com o Mac aparecem na lista.\n\nPara emparelhar um novo dispositivo Bluetooth, coloque o dispositivo no modo de emparelhamento e acesse Ajustes do Sistema → Bluetooth.";
+
 "criterion_help_bluetooth_body" = "Este critério será avaliado como verdadeiro apenas quando o dispositivo Bluetooth especificado estiver conectado ao Mac. Apenas dispositivos Bluetooth já emparelhados com o Mac aparecem na lista.\n\nPara emparelhar um novo dispositivo Bluetooth, coloque o dispositivo no modo de emparelhamento e acesse Preferências do Sistema → Bluetooth.";
 
-"criterion_help_bluetooth_body_13" = "Este critério será avaliado como verdadeiro apenas quando o dispositivo Bluetooth especificado estiver conectado ao Mac. Apenas dispositivos Bluetooth já emparelhados com o Mac aparecem na lista.\n\nPara emparelhar um novo dispositivo Bluetooth, coloque o dispositivo no modo de emparelhamento e acesse Ajustes do Sistema → Bluetooth.";
 
 
 // ----- Criterion Cisco AnyConnect VPN Help Message
@@ -1162,9 +1419,13 @@
 "criterion_help_dns_title" = "Critério de Servidor DNS";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
+"criterion_help_dns_body_13" = "Este critério será avaliado como verdadeiro quando o Mac estiver usando qualquer servidor ou endereço DNS especificado. Para adicionar os endereços DNS atuais à lista, clique no botão “+”. Para remover um endereço DNS da lista, selecione-o e clique no botão “−”.\n\nCaso tenha atualizado os servidores DNS nos Ajustes do Sistema ou alterado as configurações de rede recentemente, aguarde alguns minutos para que o macOS possa repassá-los ao Amphetamine.\n\nNota: este Acionador pode não ser ativado imediatamente sob algumas circunstâncias. O Amphetamine consultará os servidores DNS atuais do Mac, mas se eles tiverem sido atualizados ou alterados recentemente, o macOS poderá levar até dois minutos para comunicar essas alterações ao Amphetamine.";
+
 "criterion_help_dns_body" = "Este critério será avaliado como verdadeiro quando o Mac estiver usando qualquer servidor ou endereço DNS especificado. Para adicionar os endereços DNS atuais à lista, clique no botão “+”. Para remover um endereço DNS da lista, selecione-o e clique no botão “−”.\n\nCaso tenha atualizado os servidores DNS nas Preferências do Sistema ou alterado as configurações de rede recentemente, aguarde alguns minutos para que o macOS possa repassá-los ao Amphetamine.\n\nNota: este Acionador pode não ser ativado imediatamente sob algumas circunstâncias. O Amphetamine consultará os servidores DNS atuais do Mac, mas se eles tiverem sido atualizados ou alterados recentemente, o macOS poderá levar até dois minutos para comunicar essas alterações ao Amphetamine.";
 
-"criterion_help_dns_body_13" = "Este critério será avaliado como verdadeiro quando o Mac estiver usando qualquer servidor ou endereço DNS especificado. Para adicionar os endereços DNS atuais à lista, clique no botão “+”. Para remover um endereço DNS da lista, selecione-o e clique no botão “−”.\n\nCaso tenha atualizado os servidores DNS nas Ajustes do Sistema ou alterado as configurações de rede recentemente, aguarde alguns minutos para que o macOS possa repassá-los ao Amphetamine.\n\nNota: este Acionador pode não ser ativado imediatamente sob algumas circunstâncias. O Amphetamine consultará os servidores DNS atuais do Mac, mas se eles tiverem sido atualizados ou alterados recentemente, o macOS poderá levar até dois minutos para comunicar essas alterações ao Amphetamine.";
+
+
+
 
 
 
@@ -1176,7 +1437,6 @@
 "csdv_lbl_title" = "Detalhes da Sessão Atual:";
 "csdv_lbl_drive_alive_title" = "Detalhes de Disco Vivo:";
 
-// NEW IN 5.1.2
 // REARRANGE THE BELOW PLACEHOLDERS (IF NEEDED) FOR THE TARGET LANGUAGE
 // IN ENGLISH, THE PLACEHOLDERS WOULD READ LIKE: "1h 3m 45s remaining"
 
@@ -1200,7 +1460,6 @@
 // %2$@ = duration_abbrv_seconds_s
 // %3$@ = gen_use_remaining
 "csdv_time_remain_s" = "%1$02d%2$@ %3$@";
-// END NEW IN 5.1.2
 
 "csdv_bttn_disp_sleep" = "Permitir repouso da tela";
 "csdv_bttn_cdm" = "Permitir repouso do sistema com tela fechada";
@@ -1216,14 +1475,16 @@
 "statbar_mi_app" = "Enquanto App Estiver Aberto…";
 "statbar_mi_app_BigSur" = "Enquanto App Estiver Aberto";
 "statbar_mi_file" = "Enquanto Arquivo Estiver Baixando…";
-"statbar_mi_qp" = "Preferências Rápidas";
-"statbar_mi_qp_13" = "Ajustes Rápidas";
-"statbar_mi_prefs" = "Preferências…";
+
+"statbar_mi_qp_13" = "Ajustes Rápidos";
 "statbar_mi_prefs_13" = "Ajustes…";
+
+"statbar_mi_qp" = "Preferências Rápidas";
+"statbar_mi_prefs" = "Preferências…";
+
 "statbar_mi_about" = "Sobre o Amphetamine";
 "statbar_mi_fb_support" = "Feedback e Suporte";
 "statbar_mi_troubleshoot" = "Resolução de Problemas e Dúvidas";
-"statbar_mi_debugMode" = "Ativar Modo de Depuração"; // v5.0.1
 "statbar_mi_contact" = "Contatar Suporte";
 "statbar_mi_follow_dev" = "Seguir o Desenvolvedor"; // OPENS TWITTER LINK
 "statbar_mi_contribute" = "Contribuir para o Desenvolvimento do Amphetamine";
@@ -1255,9 +1516,10 @@
 "ww2_lbl_subtitle" = "O Amphetamine fica na barra de menus, no canto superior direito da tela.";
 
 // ** NOTE: DO NOT REMOVE '\n' **
+"ww2_lbl_message_13" = "Por padrão, ao clicar no ícone do Amphetamine na barra de menus, o menu do Amphetamine é aberto. Um clique com o botão direito (ou clique com a tecla Control pressionada) começa ou termina uma sessão para manter o Mac desperto. Você pode mudar esse comportamento se desejar.\n\nO Amphetamine é altamente personalizável. Você pode alterar várias coisas, como a imagem da barra de menus, o momento em que as notificações aparecem e quais sons devem ser reproduzidos, nos Ajustes do Amphetamine.";
+
 "ww2_lbl_message" = "Por padrão, ao clicar no ícone do Amphetamine na barra de menus, o menu do Amphetamine é aberto. Um clique com o botão direito (ou clique com a tecla Control pressionada) começa ou termina uma sessão para manter o Mac desperto. Você pode mudar esse comportamento se desejar.\n\nO Amphetamine é altamente personalizável. Você pode alterar várias coisas, como a imagem da barra de menus, o momento em que as notificações aparecem e quais sons devem ser reproduzidos, nas Preferências do Amphetamine.";
 
-"ww2_lbl_message_13" = "Por padrão, ao clicar no ícone do Amphetamine na barra de menus, o menu do Amphetamine é aberto. Um clique com o botão direito (ou clique com a tecla Control pressionada) começa ou termina uma sessão para manter o Mac desperto. Você pode mudar esse comportamento se desejar.\n\nO Amphetamine é altamente personalizável. Você pode alterar várias coisas, como a imagem da barra de menus, o momento em que as notificações aparecem e quais sons devem ser reproduzidos, nas Ajustes do Amphetamine.";
 
 "ww2_bttn_find_amph" = "Clique Aqui para Localizar o Amphetamine";
 
@@ -1266,9 +1528,12 @@
 "ww3_lbl_subtitle" = "O Amphetamine mantém o Mac desperto. E as telas. E os discos.";
 
 // ** NOTE: DO NOT REMOVE '\n' **
-"ww3_lbl_message" = "Uma “sessão” descreve o ato do Mac ser mantido desperto pelo Amphetamine. Para começar uma sessão, clique no ícone do Amphetamine na barra de menus e escolha uma duração. Você também pode clicar com o botão direito para começar uma sessão com a Duração Padrão. Altere a Duração Padrão em Preferências → Sessões.\n\nCaso tenha um MacBook e deseje mantê-lo desperto com a tela fechada, você pode usar o Amphetamine para fazer isso. No entanto, é altamente recomendável instalar o Amphetamine Enhancer como medida de segurança.";
+"ww3_lbl_message_13_m" = "Uma “sessão” descreve o ato do Mac ser mantido desperto pelo Amphetamine. Para começar uma sessão, clique no ícone do Amphetamine na barra de menus e escolha uma duração. Você também pode clicar com o botão direito para começar uma sessão com a Duração Padrão. Altere a Duração Padrão em Ajustes → Sessões.\n\nCaso tenha um MacBook e deseje mantê-lo desperto com a tela fechada, você pode usar o Amphetamine para fazer isso.";
 
 "ww3_lbl_message_13" = "Uma “sessão” descreve o ato do Mac ser mantido desperto pelo Amphetamine. Para começar uma sessão, clique no ícone do Amphetamine na barra de menus e escolha uma duração. Você também pode clicar com o botão direito para começar uma sessão com a Duração Padrão. Altere a Duração Padrão em Ajustes → Sessões.\n\nCaso tenha um MacBook e deseje mantê-lo desperto com a tela fechada, você pode usar o Amphetamine para fazer isso. No entanto, é altamente recomendável instalar o Amphetamine Enhancer como medida de segurança.";
+
+"ww3_lbl_message" = "Uma “sessão” descreve o ato do Mac ser mantido desperto pelo Amphetamine. Para começar uma sessão, clique no ícone do Amphetamine na barra de menus e escolha uma duração. Você também pode clicar com o botão direito para começar uma sessão com a Duração Padrão. Altere a Duração Padrão em Preferências → Sessões.\n\nCaso tenha um MacBook e deseje mantê-lo desperto com a tela fechada, você pode usar o Amphetamine para fazer isso. No entanto, é altamente recomendável instalar o Amphetamine Enhancer como medida de segurança.";
+
 
 "ww3_bttn_learn_amph_enh" = "Clique Aqui para Saber Mais sobre o Amphetamine Enhancer";
 
@@ -1277,9 +1542,10 @@
 "ww4_lbl_subtitle" = "O Amphetamine pode fazer muito mais do que você imagina.";
 
 // ** NOTE: DO NOT REMOVE '\n' **
+"ww4_lbl_message_13" = "Acionadores automatizam o processo de manter o Mac desperto com base na conexão Wi‑Fi, nível da bateria, conexões de dispositivos USB e Bluetooth, hora do dia, aplicativos abertos, endereço IP e muito mais. Acesse os Ajustes do Amphetamine para configurar seu primeiro Acionador ou clique no botão abaixo para saber mais.\n\nO recurso Disco Vivo mantém despertos os discos conectados ao Mac ao gravar periodicamente uma pequena quantidade de dados em cada um deles. Acesse os Ajustes do Amphetamine para configurar o Disco Vivo.";
+
 "ww4_lbl_message" = "Acionadores automatizam o processo de manter o Mac desperto com base na conexão Wi‑Fi, nível da bateria, conexões de dispositivos USB e Bluetooth, hora do dia, aplicativos abertos, endereço IP e muito mais. Acesse as Preferências do Amphetamine para configurar seu primeiro Acionador ou clique no botão abaixo para saber mais.\n\nO recurso Disco Vivo mantém despertos os discos conectados ao Mac ao gravar periodicamente uma pequena quantidade de dados em cada um deles. Acesse as Preferências do Amphetamine para configurar o Disco Vivo.";
 
-"ww4_lbl_message_13" = "Acionadores automatizam o processo de manter o Mac desperto com base na conexão Wi‑Fi, nível da bateria, conexões de dispositivos USB e Bluetooth, hora do dia, aplicativos abertos, endereço IP e muito mais. Acesse as Ajustes do Amphetamine para configurar seu primeiro Acionador ou clique no botão abaixo para saber mais.\n\nO recurso Disco Vivo mantém despertos os discos conectados ao Mac ao gravar periodicamente uma pequena quantidade de dados em cada um deles. Acesse as Ajustes do Amphetamine para configurar o Disco Vivo.";
 
 "ww4_bttn_learn_triggers" = "Clique Aqui para Saber Mais sobre Acionadores";
 
@@ -1288,7 +1554,7 @@
 "ww5_lbl_subtitle" = "O Amphetamine é fruto de uma paixão.";
 
 // ** NOTE: DO NOT REMOVE '\n' **
-"ww5_lbl_message" = "O Amphetamine é um presente meu para você. Realmente espero que você o ache útil, estável e prazeroso. Se você dispuser de um momento para deixar sua opinião na App Store, eu ficaria gratíssimo. Obrigado.\n\nSe você tiver dúvidas ou encontrar um problema ao usar o Amphetamine, entre em contato comigo: clique no ícone do Amphetamine na barra de menus e selecione Feedback e Suporte → Contatar Suporte.\n\nWilliam Gustafson\nCriador do Amphetamine";
+"ww5_lbl_message" = "O Amphetamine é um presente meu para você. Espero que você o ache útil, estável e prazeroso de usar. Se você dispuser de um momento para deixar sua opinião na App Store, eu ficaria gratíssimo. Obrigado.\n\nSe você tiver dúvidas ou encontrar problemas ao usar o Amphetamine, entre em contato comigo: clique no ícone do Amphetamine na barra de menus e selecione Feedback e Suporte → Contatar Suporte.\n\nWilliam Gustafson\nCriador do Amphetamine";
 
 
 
@@ -1300,11 +1566,11 @@
 
 // ** NOTE: DO NOT REMOVE '\n' **
 "about_lbl_message" = "O Amphetamine foi o meu primeiro projeto em Objective-C. Desde o lançamento inicial do Amphetamine em 2014, ele evoluiu até se tornar um dos apps mais poderosos e populares para manter o Mac desperto. Suas sugestões, feedback e suporte são os fatores que guiaram essa evolução. Obrigado.\n\nO Amphetamine sempre será um app 100% gratuito e sem anúncios, compras dentro do app ou atualizações pagas.\n\nO Amphetamine é dedicado à memória do meu amigo Isaac Kirkman.\n\nWilliam Gustafson\nCriador do Amphetamine";
-"about_lbl_hard_work" = "Desenvolver o Amphetamine dá trabalho.";
+"about_lbl_hard_work" = "🥵 Desenvolver o Amphetamine dá trabalho. 🥵";
 "about_bttn_support" = "Contatar Suporte";
 "about_bttn_rate" = "Avaliar na App Store";
 "about_bttn_ack" = "Reconhecimentos";
-
+"about_bttn_learn_more" = "Saber mais";
 
 
 
@@ -1313,8 +1579,9 @@
 // ----- QUICK PREFERENCES
 // ---------------------------------------------------------------------------
 
+"qp_lbl_about_13" = "Os itens dos Ajustes Rápidos representam o estado dos itens correspondentes nos Ajustes, e não necessariamente, da sessão atual.";
 "qp_lbl_about" = "Os itens das Preferências Rápidas representam o estado dos itens correspondentes nas Preferências, e não necessariamente, da sessão atual.";
-"qp_lbl_about_13" = "Os itens das Ajustes Rápidas representam o estado dos itens correspondentes nas Ajustes, e não necessariamente, da sessão atual.";
+
 "qp_lbl_nt_sess" = "Padrões da Sessão";
 "qp_lbl_all_sess" = "Controle do Sistema";
 "qp_lbl_other" = "Outros";
@@ -1330,13 +1597,16 @@
 // ----- Quick Preferences Help Message
 
 // Title
+"help_quick_prefs_title_13" = "Ajustes Rápidos";
 "help_quick_prefs_title" = "Preferências Rápidas";
-"help_quick_prefs_title_13" = "Ajustes Rápidas";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
+"help_quick_prefs_body_13" = "Cada item dos Ajustes Rápidos está relacionado ao seu item correspondente nos Ajustes do Amphetamine.\n\nNote que o estado de um item nos Ajustes Rápidos pode não refletir o comportamento da sessão atual. Isso ocorre especificamente em sessões com Acionador.\n\nO comportamento da sessão atual pode ser alterado ou substituído a qualquer momento em Detalhes da Sessão Atual, no menu do Amphetamine. Para ativar ou desativar esse item no menu, acesse Ajustes → Aparência → Extras do Menu.";
+
 "help_quick_prefs_body" = "Cada item das Preferências Rápidas está relacionado ao seu item correspondente nas Preferências do Amphetamine.\n\nNote que o estado de um item nas Preferências Rápidas pode não refletir o comportamento da sessão atual. Isso ocorre especificamente em sessões com Acionador.\n\nO comportamento da sessão atual pode ser alterado ou substituído a qualquer momento em Detalhes da Sessão Atual, no menu do Amphetamine. Para ativar ou desativar esse item no menu, acesse Preferências → Aparência → Extras do Menu.";
 
-"help_quick_prefs_body_13" = "Cada item das Ajustes Rápidas está relacionado ao seu item correspondente nas Ajustes do Amphetamine.\n\nNote que o estado de um item nas Ajustes Rápidas pode não refletir o comportamento da sessão atual. Isso ocorre especificamente em sessões com Acionador.\n\nO comportamento da sessão atual pode ser alterado ou substituído a qualquer momento em Detalhes da Sessão Atual, no menu do Amphetamine. Para ativar ou desativar esse item no menu, acesse Ajustes → Aparência → Extras do Menu.";
+
+
 
 // ---------------------------------------------------------------------------
 // ----- OTHER HELP MESSAGES
@@ -1359,16 +1629,16 @@
 // Body ** NOTE: DO NOT REMOVE '\n' **
 "help_app_picker_body" = "Para ver um app ou processo na lista, ele deve estar aberto. Use a opção “Não mostrar apps auxiliares ou processos” para filtrar a lista e incluir ou não esses itens. Apps auxiliares e processos podem não ter uma interface e, por muitas vezes, são executados em segundo plano.\n\nCaso um app ou processo não conste da lista, ele não está aberto ou a tecnologia de Sandbox de Apps do macOS impede que o Amphetamine o observe. Para contornar a limitação de sandbox, é preciso instalar o Amphetamine Enhancer.\n\nCaso tenha instalado o Amphetamine Enhancer a ainda assim não veja o app ou processo desejado (e tenha certeza de que ele esteja aberto), aguarde 10 segundos e clique no botão “↻” à direita do campo de busca para atualizar a lista.";
 
-
 // ----- CLOSED DISPLAY MODE WARNING
 
 // Title
 "cdm_warning_title" = "Sobre as Sessões do Modo com Tela Fechada";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
-"cdm_warning_body" = "• Estado da Alimentação\nAs sessões do Modo com Tela Fechada falharão se o Mac for desconectado e reconectado a uma fonte de alimentação ou adaptador. A sessão também falhará se o Mac estiver desconectado de uma fonte de alimentação ou adaptador quando a sessão começar e for conectado a uma fonte de alimentação ou adaptador durante a sessão. Essa restrição não se aplica a outros tipos de sessão e é exigida pelo macOS.\n\n• Superaquecimento e Esgotamento da Bateria\nO Mac poderia facilmente sobreaquecer dentro de uma bolsa ou case e a bateria poderia se esgotar completamente se você se esquecer que uma sessão do Modo com Tela Fechada está ativada. Considere ativar os avisos do Modo com Tela Fechada em Preferências → Notificações.\n\n• Medida de Segurança do Amphetamine Enhancer\nSe o Amphetamine falhar durante uma sessão do Modo com Tela Fechada, o Mac poderá ser incapaz de retornar ao comportamento de repouso normal até que você reabra o Amphetamine ou reinicie o Mac. É altamente recomendável instalar o Amphetamine Enhancer como medida de segurança.";
+"cdm_warning_body_13" = "• Estado da Alimentação\nAs sessões do Modo com Tela Fechada falharão se o Mac for desconectado e reconectado a uma fonte de alimentação ou adaptador. Esse problema não afeta todos os Macs e o Amphetamine não pode detectar se uma sessão realmente falhou.\n\n• Superaquecimento e Esgotamento da Bateria\nO Mac poderia facilmente sobreaquecer dentro de uma bolsa ou case e a bateria poderia se esgotar completamente se você se esquecer que uma sessão do Modo com Tela Fechada está ativada. Considere ativar os avisos do Modo com Tela Fechada em Ajustes → Notificações.\n\n• Medida de Segurança do Amphetamine Enhancer\nSe o Amphetamine falhar durante uma sessão do Modo com Tela Fechada, o Mac poderá ser incapaz de retornar ao comportamento de repouso normal até que você reabra o Amphetamine ou reinicie o Mac. É altamente recomendável instalar o Amphetamine Enhancer como medida de segurança.";
 
-"cdm_warning_body_13" = "• Estado da Alimentação\nAs sessões do Modo com Tela Fechada falharão se o Mac for desconectado e reconectado a uma fonte de alimentação ou adaptador. A sessão também falhará se o Mac estiver desconectado de uma fonte de alimentação ou adaptador quando a sessão começar e for conectado a uma fonte de alimentação ou adaptador durante a sessão. Essa restrição não se aplica a outros tipos de sessão e é exigida pelo macOS.\n\n• Superaquecimento e Esgotamento da Bateria\nO Mac poderia facilmente sobreaquecer dentro de uma bolsa ou case e a bateria poderia se esgotar completamente se você se esquecer que uma sessão do Modo com Tela Fechada está ativada. Considere ativar os avisos do Modo com Tela Fechada em Ajustes → Notificações.\n\n• Medida de Segurança do Amphetamine Enhancer\nSe o Amphetamine falhar durante uma sessão do Modo com Tela Fechada, o Mac poderá ser incapaz de retornar ao comportamento de repouso normal até que você reabra o Amphetamine ou reinicie o Mac. É altamente recomendável instalar o Amphetamine Enhancer como medida de segurança.";
+"cdm_warning_body" = "• Estado da Alimentação\nAs sessões do Modo com Tela Fechada falharão se o Mac for desconectado e reconectado a uma fonte de alimentação ou adaptador. Esse problema não afeta todos os Macs e o Amphetamine não pode detectar se uma sessão realmente falhou.\n\n• Superaquecimento e Esgotamento da Bateria\nO Mac poderia facilmente sobreaquecer dentro de uma bolsa ou case e a bateria poderia se esgotar completamente se você se esquecer que uma sessão do Modo com Tela Fechada está ativada. Considere ativar os avisos do Modo com Tela Fechada em Preferências → Notificações.\n\n• Medida de Segurança do Amphetamine Enhancer\nSe o Amphetamine falhar durante uma sessão do Modo com Tela Fechada, o Mac poderá ser incapaz de retornar ao comportamento de repouso normal até que você reabra o Amphetamine ou reinicie o Mac. É altamente recomendável instalar o Amphetamine Enhancer como medida de segurança.";
+
 
 // ----- FAILED CLOSED DISPLAY MODE SESSION WARNING
 
@@ -1376,10 +1646,10 @@
 "cdm_fail_warning_title" = "Falha na Sessão do Modo com Tela Fechada";
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
-"cdm_fail_warning_body" = "Uma sessão do Modo com Tela Fechada provavelmente falhou porque uma fonte de alimentação ou adaptador foi conectado. Alguns Macs são afetados por isso, enquanto outros não.\n\nCaso este Mac não seja afetado por esse problema, você pode desativar esse recurso abaixo.";
+"cdm_fail_warning_body" = "Uma sessão do Modo com Tela Fechada provavelmente falhou porque uma fonte de alimentação ou adaptador foi conectado.\n\nDevido a restrições no macOS, o Amphetamine não pode detectar se uma sessão realmente falhou. Caso tenha certeza de que este Mac não seja afetado por esse problema, você pode desativar esse recurso abaixo.\n\nO Amphetamine terminou automaticamente a sessão do Modo com Tela Fechada que estava em execução. Se você desativar esse recurso, as sessões do Modo com Tela Fechada não serão terminadas automaticamente no futuro.";
 
 // ----- FAILED CLOSED DISPLAY MODE SESSION WARNING SUPPRESSION
-"cdm_fail_warning_suppression" =  "Desativar término automático da sessão do Modo com Tela Fechada";
+"cdm_fail_warning_suppression" = "Desativar término automático da sessão do Modo com Tela Fechada";
 
 
 // ----- TRIGGER SESSION WARNING
@@ -1414,27 +1684,31 @@
 */
 
 // Body ** NOTE: DO NOT REMOVE '\n' **
-"sess_is_trigger_body" = "Você modificou uma preferência que se aplica apenas a sessões sem Acionador.\n\nCada Acionador tem sua própria opção de “%@”, a qual pode ser alterada ao editar o Acionador. Para editar um Acionador, acesse Preferências → Acionadores e clique duas vezes no Acionador que deseja editar.\n\nCaso deseje %@ temporariamente %@ pela duração desta sessão com Acionador, clique no ícone do Amphetamine na barra de menus e %@ a opção “%@” em Detalhes da Sessão Atual.\n\nCaso esses detalhes não apareçam, acesse Preferências → Aparência → Extras do Menu e selecione a opção “Mostrar detalhes da sessão atual”.";
+"sess_is_trigger_body_13" = "Você modificou uma opção que é aplicada apenas a sessões sem Acionador.\n\nCada Acionador tem sua própria opção de “%@”, a qual pode ser alterada ao editar o Acionador. Para editar um Acionador, acesse Ajustes → Acionadores e clique duas vezes no Acionador que deseja editar.\n\nCaso deseje %@ temporariamente %@ pela duração desta sessão com Acionador, clique no ícone do Amphetamine na barra de menus e %@ a opção “%@” em Detalhes da Sessão Atual.\n\nCaso esses detalhes não apareçam, acesse Ajustes → Aparência → Extras do Menu e selecione a opção “Mostrar detalhes da sessão atual”.";
 
-"sess_is_trigger_body_13" = "Você modificou uma preferência que se aplica apenas a sessões sem Acionador.\n\nCada Acionador tem sua própria opção de “%@”, a qual pode ser alterada ao editar o Acionador. Para editar um Acionador, acesse Ajustes → Acionadores e clique duas vezes no Acionador que deseja editar.\n\nCaso deseje %@ temporariamente %@ pela duração desta sessão com Acionador, clique no ícone do Amphetamine na barra de menus e %@ a opção “%@” em Detalhes da Sessão Atual.\n\nCaso esses detalhes não apareçam, acesse Ajustes → Aparência → Extras do Menu e selecione a opção “Mostrar detalhes da sessão atual”.";
+"sess_is_trigger_body" = "Você modificou uma opção que é aplicada apenas a sessões sem Acionador.\n\nCada Acionador tem sua própria opção de “%@”, a qual pode ser alterada ao editar o Acionador. Para editar um Acionador, acesse Preferências → Acionadores e clique duas vezes no Acionador que deseja editar.\n\nCaso deseje %@ temporariamente %@ pela duração desta sessão com Acionador, clique no ícone do Amphetamine na barra de menus e %@ a opção “%@” em Detalhes da Sessão Atual.\n\nCaso esses detalhes não apareçam, acesse Preferências → Aparência → Extras do Menu e selecione a opção “Mostrar detalhes da sessão atual”.";
+
 
 // ----- LOCK SCREEN MESSAGE
 
 "lck_scrn_request_title" = "Para bloquear a tela, o Amphetamine precisa de acesso aos recursos de acessibilidade.";
 
 // ** NOTE: DO NOT REMOVE '\n' **
+"lck_scrn_request_body_13" = "Você pode conceder acesso aos recursos de acessibilidade ao Amphetamine em Ajustes do Sistema → Segurança e Privacidade → Privacidade → Acessibilidade.\n\nNos Ajustes do Sistema, clique no ícone de cadeado no canto inferior esquerdo e digite a senha do Mac quando solicitada. Depois, selecione a caixa ao lado do Amphetamine na seção Acessibilidade da aba Privacidade dos ajustes de Segurança e Privacidade.\n\nCaso não veja o Amphetamine nessa lista, clique no botão “+” e selecione‑o na pasta Aplicativos.\n\nDepois de conceder acesso ao Amphetamine, volte aqui e tente ativar este recurso novamente.";
+
 "lck_scrn_request_body" = "Você pode conceder acesso aos recursos de acessibilidade ao Amphetamine em Preferências do Sistema → Segurança e Privacidade → Privacidade → Acessibilidade.\n\nNas Preferências do Sistema, clique no ícone de cadeado no canto inferior esquerdo e digite a senha do Mac quando solicitada. Depois, selecione a caixa ao lado do Amphetamine na seção Acessibilidade da aba Privacidade das preferências de Segurança e Privacidade.\n\nCaso não veja o Amphetamine nessa lista, clique no botão “+” e selecione‑o na pasta Aplicativos.\n\nDepois de conceder acesso ao Amphetamine, volte aqui e tente ativar este recurso novamente.";
 
-"lck_scrn_request_body_13" = "Você pode conceder acesso aos recursos de acessibilidade ao Amphetamine em Ajustes do Sistema → Segurança e Privacidade → Privacidade → Acessibilidade.\n\nNas Ajustes do Sistema, clique no ícone de cadeado no canto inferior esquerdo e digite a senha do Mac quando solicitada. Depois, selecione a caixa ao lado do Amphetamine na seção Acessibilidade da aba Privacidade das ajustes de Segurança e Privacidade.\n\nCaso não veja o Amphetamine nessa lista, clique no botão “+” e selecione‑o na pasta Aplicativos.\n\nDepois de conceder acesso ao Amphetamine, volte aqui e tente ativar este recurso novamente.";
 
 
 // ----- CURSOR MOVEMENT MESSAGE
 
 "move_cursor_request_title" = "Para mover o cursor, o Amphetamine precisa de acesso aos recursos de acessibilidade.";
 
+"move_cursor_request_body_13" = "Você pode conceder acesso aos recursos de acessibilidade ao Amphetamine em Ajustes do Sistema → Segurança e Privacidade → Privacidade → Acessibilidade.\n\nNos Ajustes do Sistema, clique no ícone de cadeado no canto inferior esquerdo e digite a senha do Mac quando solicitada. Depois, selecione a caixa ao lado do Amphetamine na seção Acessibilidade da aba Privacidade dos ajustes de Segurança e Privacidade.\n\nCaso não veja o Amphetamine nessa lista, clique no botão “+” e selecione‑o na pasta Aplicativos.\n\nDepois de conceder acesso ao Amphetamine, volte aqui e tente ativar este recurso novamente.";
+
 "move_cursor_request_body" = "Você pode conceder acesso aos recursos de acessibilidade ao Amphetamine em Preferências do Sistema → Segurança e Privacidade → Privacidade → Acessibilidade.\n\nNas Preferências do Sistema, clique no ícone de cadeado no canto inferior esquerdo e digite a senha do Mac quando solicitada. Depois, selecione a caixa ao lado do Amphetamine na seção Acessibilidade da aba Privacidade das preferências de Segurança e Privacidade.\n\nCaso não veja o Amphetamine nessa lista, clique no botão “+” e selecione‑o na pasta Aplicativos.\n\nDepois de conceder acesso ao Amphetamine, volte aqui e tente ativar este recurso novamente.";
 
-"move_cursor_request_body_13" = "Você pode conceder acesso aos recursos de acessibilidade ao Amphetamine em Ajustes do Sistema → Segurança e Privacidade → Privacidade → Acessibilidade.\n\nNas Ajustes do Sistema, clique no ícone de cadeado no canto inferior esquerdo e digite a senha do Mac quando solicitada. Depois, selecione a caixa ao lado do Amphetamine na seção Acessibilidade da aba Privacidade das ajustes de Segurança e Privacidade.\n\nCaso não veja o Amphetamine nessa lista, clique no botão “+” e selecione‑o na pasta Aplicativos.\n\nDepois de conceder acesso ao Amphetamine, volte aqui e tente ativar este recurso novamente.";
+
 
 
 // ----- WHILE FILE IS DOWNLOADING MESSAGE
@@ -1476,8 +1750,9 @@
 "alert_dont_show_type_again" = "Não mostrar este tipo de mensagem novamente";
 "alert_dont_show_again" = "Não mostrar esta mensagem novamente";
 "alert_dont_ask_again" = "Não perguntar novamente";
-"alert_open_sys_prefs" = "Abrir Preferências do Sistema";
+
 "alert_open_sys_prefs_13" = "Abrir Ajustes do Sistema";
+"alert_open_sys_prefs" = "Abrir Preferências do Sistema";
 
 // GENERIC ERROR MESSAGE
 "error_generic_went_wrong_title" = "Ops. Algo deu errado.";
@@ -1491,9 +1766,11 @@
 "alert_trig_scn_svr_bttn_enable" = "Ativar Protetor de Tela";
 
 "alert_trig_scn_svr_title" = "Este Acionador não está configurado para permitir o protetor de tela.";
-"alert_trig_scn_svr_body" = "Embora este Acionador não esteja configurado para permitir o protetor de tela, você pode permiti-lo nesta sessão. Para que este Acionador sempre permita o protetor de tela, acesse Preferências → Acionadores e clique duas vezes no Acionador para editá-lo.\n\nCaso deseje permitir o protetor de tela apenas nesta sessão, escolha um intervalo abaixo e clique em Ativar Protetor de Tela.";
 
 "alert_trig_scn_svr_body_13" = "Embora este Acionador não esteja configurado para permitir o protetor de tela, você pode permiti-lo nesta sessão. Para que este Acionador sempre permita o protetor de tela, acesse Ajustes → Acionadores e clique duas vezes no Acionador para editá-lo.\n\nCaso deseje permitir o protetor de tela apenas nesta sessão, escolha um intervalo abaixo e clique em Ativar Protetor de Tela.";
+
+"alert_trig_scn_svr_body" = "Embora este Acionador não esteja configurado para permitir o protetor de tela, você pode permiti-lo nesta sessão. Para que este Acionador sempre permita o protetor de tela, acesse Preferências → Acionadores e clique duas vezes no Acionador para editá-lo.\n\nCaso deseje permitir o protetor de tela apenas nesta sessão, escolha um intervalo abaixo e clique em Ativar Protetor de Tela.";
+
 
 // ----- DRIVE ALIVE SANDBOX ALERT
 "alert_drivealive_tech_det_title" = "Alguns detalhes técnicos…";
@@ -1509,13 +1786,14 @@
 "alert_app_select_body" = "Talvez você não tenha selecionado um app ou o app selecionado tenha sido encerrado. Selecione outro app ou reabra o app selecionado anteriormente.";
 
 // ----- APPLESCRIPT ERROR
-"alert_applescript_fail_title" = "Ocorreu um erro.";
+"alert_applescript_fail_title" = "O Amphetamine não pôde entender a mensagem recebida do AppleScript.";
 "alert_applescript_fail_title" = "O Amphetamine não pôde entender a mensagem recebida do AppleScript.";
 
 // ----- LOCK SCREEN FAILURE
 "alert_lck_scrn_fail_title" = "O Amphetamine não pôde bloquear a tela.";
-"alert_lck_scrn_fail_body" = "Acesse Preferências → Controle do Sistema para reativar esse recurso.";
+
 "alert_lck_scrn_fail_body_13" = "Acesse Ajustes → Controle do Sistema para reativar esse recurso.";
+"alert_lck_scrn_fail_body" = "Acesse Preferências → Controle do Sistema para reativar esse recurso.";
 
 // ----- DEFAULT DURATION
 "alert_dd_less_one_min_title" = "A duração padrão não pode ser de menos de um minuto.";
@@ -1530,10 +1808,12 @@
 "cust_img_save_err_body" = "Ocorreu um erro desconhecido. As imagens padrão serão usadas.";
 
 // ----- RESET PREFERENCES CONFIRMATION
+"prefs_reset_conf_title_13" = "Tem certeza de que deseja redefinir os ajustes do Amphetamine?";
+"prefs_reset_conf_body_13" = "Todos os ajustes serão redefinidos aos valores padrão e todas as configurações de Acionadores e Disco Vivo serão perdidas.";
+
 "prefs_reset_conf_title" = "Tem certeza de que deseja redefinir as preferências do Amphetamine?";
-"prefs_reset_conf_title_13" = "Tem certeza de que deseja redefinir as ajustes do Amphetamine?";
 "prefs_reset_conf_body" = "Todas as preferências serão redefinidas aos valores padrão e todas as configurações de Acionadores e Disco Vivo serão perdidas.";
-"prefs_reset_conf_body_13" = "Todas as ajustes serão redefinidas aos valores padrão e todas as configurações de Acionadores e Disco Vivo serão perdidas.";
+
 
 // ----- RESET WARNINGS & DIALOGS CONFIRMATION
 "warn_diag_reset_conf_title" = "Avisos e diálogos redefinidos com sucesso.";
@@ -1545,8 +1825,12 @@
 
 // ----- DNS SERVER CRITERIA MESSAGE
 "dns_no_new_serv_title" = "Nenhum servidor DNS foi encontrado.";
+
+"dns_no_new_serv_body_13" = "Os servidores DNS que aparecem na lista atualmente são os únicos informados como em uso pelo macOS. Caso tenha atualizado os servidores DNS nos Ajustes do Sistema ou alterado a configuração de rede, aguarde alguns minutos e tente novamente.";
+
 "dns_no_new_serv_body" = "Os servidores DNS que aparecem na lista atualmente são os únicos informados como em uso pelo macOS. Caso tenha atualizado os servidores DNS nas Preferências do Sistema ou alterado a configuração de rede, aguarde alguns minutos e tente novamente.";
-"dns_no_new_serv_body_13" = "Os servidores DNS que aparecem na lista atualmente são os únicos informados como em uso pelo macOS. Caso tenha atualizado os servidores DNS nas Ajustes do Sistema ou alterado a configuração de rede, aguarde alguns minutos e tente novamente.";
+
+
 
 // ----- DRIVE ALIVE WRITE ERROR
 "drive_alive_write_err_title" = "Ocorreu um erro.";
@@ -1566,8 +1850,9 @@
 "alert_disable_trig_title" = "Uma sessão com Acionador está em andamento.";
 
 // PLACEHOLDER IS NAME OF TRIGGER
+"alert_disable_trig_body_13" = "Para terminar esta sessão, é preciso desativar o seguinte Acionador: \n\n%@\n\nVocê pode usar o botão abaixo para desativar todos os Acionadores ou acessar os Ajustes do Amphetamine para desativar apenas esse Acionador específico. Você sempre pode reativar todos os Acionadores nos Ajustes do Amphetamine mais tarde.";
+
 "alert_disable_trig_body" = "Para terminar esta sessão, é preciso desativar o seguinte Acionador: \n\n%@\n\nVocê pode usar o botão abaixo para desativar todos os Acionadores ou acessar as Preferências do Amphetamine para desativar apenas esse Acionador específico. Você sempre pode reativar todos os Acionadores nas Preferências do Amphetamine mais tarde.";
-"alert_disable_trig_body_13" = "Para terminar esta sessão, é preciso desativar o seguinte Acionador: \n\n%@\n\nVocê pode usar o botão abaixo para desativar todos os Acionadores ou acessar as Ajustes do Amphetamine para desativar apenas esse Acionador específico. Você sempre pode reativar todos os Acionadores nas Ajustes do Amphetamine mais tarde.";
 
 "alert_disable_trig_bttn_disable" = "Desativar Todos os Acionadores";
 "alert_disable_trig_bttn_suppress" = "Desativar automaticamente todos os Acionadores da próxima vez";
@@ -1595,23 +1880,25 @@
 "alert_trigger_eval_fail_title" = "A avaliação do critério do Acionador falhou.";
 "alert_trigger_eval_fail_body" = "Ocorreu um erro ao tentar avaliar o critério de %@ do Acionador “%@”.\n\nSe este problema ocorrer com frequência, tente apagar e recriar o Acionador.";
 
-
-
 // ----- AMPHETAMINE 3 → 4/5 PREFERENCES CONVERSION
 "amph3_prefs_cnvrt_bttn_migrate" = "Migrar";
 "amph3_prefs_cnvrt_bttn_reset" = "Redefinir";
 "amph3_prefs_cnvrt_bttn_backup" = "Fazer Backup";
 "amph3_prefs_cnvrt_bttn_quit" = "Encerrar";
 
-"amph3_prefs_cnvrt_message" = "Devido a todos os novos recursos incríveis do Amphetamine 5, as preferências do Amphetamine 3 precisam ser migradas ou redefinidas. Se você optar por migrar, o Amphetamine tentará migrar todas as preferências anteriores (incluindo Acionadores, ajustes de Disco Vivo, ícones, durações, atalhos, etc.) para o novo formato do Amphetamine 5.\n\nObviamente, há algum risco nessa operação. Migre com cautela. Se você não puder perder nenhuma das preferências do Amphetamine 3, faça um backup antes de tentar migrá-las.\n\nSe você preferir começar do zero (e por quê não?), opte por redefinir. Se esta mensagem estiver sendo exibida inesperadamente, clique em Redefinir.";
+"amph3_prefs_cnvrt_message_13" = "Devido a todos os novos recursos incríveis do Amphetamine 5, os ajustes do Amphetamine 3 precisam ser migrados ou redefinidos. Se você optar por migrar, o Amphetamine tentará migrar todos os ajustes anteriores (incluindo Acionadores, ajustes de Disco Vivo, ícones, durações, atalhos, etc.) para o novo formato do Amphetamine 5.\n\nObviamente, há algum risco nessa operação. Migre com cautela. Se você não puder perder nenhum dos ajustes do Amphetamine 3, faça um backup antes de tentar migrá-los.\n\nSe você preferir começar do zero (e por quê não?), opte por redefinir. Se esta mensagem estiver sendo exibida inesperadamente, clique em Redefinir.";
+    
+"amph3_prefs_cnvrt_backedup_13" = "Um backup dos ajustes do Amphetamine foi feito.";
+"amph3_prefs_cnvrt_ask_13" = "Uma solicitação para que você migre ou redefina os ajustes será feita agora.";
 
+"amph3_prefs_cnvrt_message" = "Devido a todos os novos recursos incríveis do Amphetamine 5, as preferências do Amphetamine 3 precisam ser migradas ou redefinidas. Se você optar por migrar, o Amphetamine tentará migrar todas as preferências anteriores (incluindo Acionadores, ajustes de Disco Vivo, ícones, durações, atalhos, etc.) para o novo formato do Amphetamine 5.\n\nObviamente, há algum risco nessa operação. Migre com cautela. Se você não puder perder nenhuma das preferências do Amphetamine 3, faça um backup antes de tentar migrá-las.\n\nSe você preferir começar do zero (e por quê não?), opte por redefinir. Se esta mensagem estiver sendo exibida inesperadamente, clique em Redefinir.";
+    
 "amph3_prefs_cnvrt_backedup" = "Um backup das preferências do Amphetamine foi feito.";
 "amph3_prefs_cnvrt_ask" = "Uma solicitação para que você migre ou redefina as preferências será feita agora.";
 
-"amph3_prefs_cnvrt_message_13" = "Devido a todos os novos recursos incríveis do Amphetamine 5, as ajustes do Amphetamine 3 precisam ser migradas ou redefinidas. Se você optar por migrar, o Amphetamine tentará migrar todas as ajustes anteriores (incluindo Acionadores, ajustes de Disco Vivo, ícones, durações, atalhos, etc.) para o novo formato do Amphetamine 5.\n\nObviamente, há algum risco nessa operação. Migre com cautela. Se você não puder perder nenhuma das ajustes do Amphetamine 3, faça um backup antes de tentar migrá-las.\n\nSe você preferir começar do zero (e por quê não?), opte por redefinir. Se esta mensagem estiver sendo exibida inesperadamente, clique em Redefinir.";
 
-"amph3_prefs_cnvrt_backedup_13" = "Um backup das ajustes do Amphetamine foi feito.";
-"amph3_prefs_cnvrt_ask_13" = "Uma solicitação para que você migre ou redefina as ajustes será feita agora.";
+
+
 
 
 
@@ -1619,7 +1906,7 @@
 // ----- NOTIFICATION MESSAGES
 // ---------------------------------------------------------------------------
 
-"notif_session_not_active" = "Não há uma sessão ativa";
+"notif_session_not_active" = "Não há uma sessão ativa";
 "notif_amph_keep_awake" = "O Amphetamine está mantendo o Mac desperto";
 "notif_amph_trig_start" = "Sessão com Acionador começada";
 "notif_amph_trig_end" = "Sessão com Acionador terminada";
@@ -1685,12 +1972,12 @@
 "trig_err_dns" = "• O critério de Servidor DNS está ativado, mas nenhum endereço de servidor foi encontrado.\n\n";
 "trig_err_app" = "• O critério de Aplicativo está ativado, mas nenhum app foi selecionado.\n\n";
 "trig_err_sched" = "• O critério de Agendamento está ativado, mas nenhum dia foi selecionado.\n\n";
-"trig_err_displays" =  "• O critério de Telas está ativado, mas o campo de número está em branco.\n\n";
-"trig_err_vol" =  "• O critério de Volume/Disco está ativado, mas nenhum volume ou disco foi selecionado.\n\n";
-"trig_err_usb" =  "• O critério de Dispositivo USB está ativado, mas nenhum dispositivo foi selecionado.\n\n";
-"trig_err_bluetooth" =  "• O critério de Dispositivo Bluetooth está ativado, mas nenhum dispositivo foi selecionado.\n\n";
-"trig_err_cpu" =  "• O critério de Uso da CPU está ativado, mas nenhum valor foi digitado.\n\n";
-"trig_err_idle" =  "• O critério de Tempo Ocioso está ativado, mas nenhum valor foi digitado.\n\n";
+"trig_err_displays" = "• O critério de Telas está ativado, mas o campo de número está em branco.\n\n";
+"trig_err_vol" = "• O critério de Volume/Disco está ativado, mas nenhum volume ou disco foi selecionado.\n\n";
+"trig_err_usb" = "• O critério de Dispositivo USB está ativado, mas nenhum dispositivo foi selecionado.\n\n";
+"trig_err_bluetooth" = "• O critério de Dispositivo Bluetooth está ativado, mas nenhum dispositivo foi selecionado.\n\n";
+"trig_err_cpu" = "• O critério de Uso da CPU está ativado, mas nenhum valor foi digitado.\n\n";
+"trig_err_idle" = "• O critério de Tempo Ocioso está ativado, mas nenhum valor foi digitado.\n\n";
 
 // EDIT TRIGGER ERRORS
 "trig_err_cant_edit" = "O Acionador “%@” não pode ser editado no momento."; // PLACEHOLDER IS NAME OF TRIGGER
@@ -1699,35 +1986,4 @@
 "trig_err_usb_edit" = "O dispositivo USB usado com este Acionador não está conectado no momento.\n\nConecte “%@” e tente novamente."; // PLACEHOLDER IS NAME OF USB DEVICE
 "trig_err_bluetooth_edit" = "O dispositivo Bluetooth usado com este Acionador não está mais emparelhado.\n\nEmparelhe “%@” e tente novamente."; // PLACEHOLDER IS NAME OF BLUETOOTH DEVICE
 "trig_err_audio_edit" = "A saída de áudio usada com este Acionador não está disponível no momento.\n\nConecte “%@” e tente novamente."; // PLACEHOLDER IS NAME OF AUDIO OUTPUT DEVICE
-
-
-
-
-
-
-// EDIT MENU
-
-/* Class = "NSMenu"; title = "Edit"; ObjectID = "W48-6f-4Dl"; */
-"EditMenu" = "Editar";
-
-/* Class = "NSMenuItem"; title = "Undo"; ObjectID = "dRJ-4n-Yzg"; */
-"dRJ-4n-Yzg.title" = "Desfazer";
-
-/* Class = "NSMenuItem"; title = "Redo"; ObjectID = "6dh-zS-Vam"; */
-"6dh-zS-Vam.title" = "Refazer";
-
-/* Class = "NSMenuItem"; title = "Cut"; ObjectID = "uRl-iY-unG"; */
-"uRl-iY-unG.title" = "Cortar";
-
-/* Class = "NSMenuItem"; title = "Copy"; ObjectID = "x3v-GG-iWU"; */
-"x3v-GG-iWU.title" = "Copiar";
-
-/* Class = "NSMenuItem"; title = "Paste"; ObjectID = "gVA-U4-sdL"; */
-"gVA-U4-sdL.title" = "Colar";
-
-/* Class = "NSMenuItem"; title = "Delete"; ObjectID = "pa3-QI-u2k"; */
-"pa3-QI-u2k.title" = "Apagar";
-
-/* Class = "NSMenuItem"; title = "Select All"; ObjectID = "Ruw-6m-B2m"; */
-"Ruw-6m-B2m.title" = "Selecionar Tudo";
 
